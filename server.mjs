@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createVisitCounter } from './visit-counter.mjs';
+import { createContactStore } from './contact-store.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -11,6 +12,152 @@ const HOST = process.env.HOST || '127.0.0.1';
 const PORT = Number(process.env.PORT || 3001);
 const INDEX_PATH = path.join(__dirname, 'index.html');
 const DEFAULT_VISITS_PATH = path.join(__dirname, 'data', 'visits.json');
+const DEFAULT_MESSAGES_PATH = path.join(__dirname, 'data', 'messages.jsonl');
+
+const CONTACT_BODY_LIMIT = 64 * 1024;
+const CONTACT_WINDOW_MS = 10 * 60 * 1000;
+const CONTACT_MAX_PER_WINDOW = 3;
+const CONTACT_MESSAGE_MAX = 5000;
+
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function envMailer() {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) return null;
+  const to = process.env.CONTACT_TO || 'info@selektronika.pl';
+  const from = process.env.CONTACT_FROM || 'M1 AI STARTER <onboarding@resend.dev>';
+  return async function send(entry) {
+    const response = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        from,
+        to,
+        subject: `[M1 AI STARTER] ${entry.subject}`,
+        text: `Imię i nazwisko: ${entry.name}\nE-mail: ${entry.email}\n\nWiadomość:\n${entry.message}`,
+        reply_to: entry.email,
+      }),
+      signal: AbortSignal.timeout(10000),
+    });
+    if (!response.ok) {
+      throw new Error(`Mailer odpowiedział statusem ${response.status}`);
+    }
+  };
+}
+
+function clientIpOf(req) {
+  const forwarded = req.headers['x-forwarded-for'];
+  const first = typeof forwarded === 'string' ? forwarded.split(',')[0].trim() : '';
+  return first || req.socket.remoteAddress || 'nieznany';
+}
+
+function readJsonBody(req, limit) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    let size = 0;
+    let settled = false;
+
+    function fail(err) {
+      if (settled) return;
+      settled = true;
+      reject(err);
+    }
+
+    req.on('data', (chunk) => {
+      size += chunk.length;
+      if (size > limit) {
+        // Nie niszczymy gniazda — handler musi jeszcze wysłać odpowiedź 413.
+        fail(Object.assign(new Error('Payload too large'), { statusCode: 413 }));
+        return;
+      }
+      if (!settled) chunks.push(chunk);
+    });
+    req.on('end', () => {
+      if (settled) return;
+      settled = true;
+      const raw = Buffer.concat(chunks).toString('utf8');
+      try {
+        resolve(raw ? JSON.parse(raw) : {});
+      } catch {
+        reject(Object.assign(new Error('Invalid JSON'), { statusCode: 400 }));
+      }
+    });
+    req.on('error', fail);
+  });
+}
+
+function validateContactPayload(payload) {
+  const name = typeof payload.name === 'string' ? payload.name.trim() : '';
+  const email = typeof payload.email === 'string' ? payload.email.trim() : '';
+  const subject = typeof payload.subject === 'string' ? payload.subject.trim() : '';
+  const message = typeof payload.message === 'string' ? payload.message.trim() : '';
+
+  if (!name) return { error: 'Podaj swoje imię i nazwisko.' };
+  if (!email || !EMAIL_PATTERN.test(email)) return { error: 'Podaj poprawny adres e-mail.' };
+  if (!subject) return { error: 'Wpisz temat wiadomości.' };
+  if (!message) return { error: 'Wpisz treść wiadomości.' };
+  if (message.length > CONTACT_MESSAGE_MAX) return { error: 'Wiadomość jest za długa — maks. 5000 znaków.' };
+  return { value: { name, email, subject, message } };
+}
+
+async function handleContactRequest(pathname, req, res, method, contactStore, mailer) {
+  if (pathname !== '/api/contact') return false;
+
+  if (method !== 'POST') {
+    sendText(res, method, 405, 'Method Not Allowed\n', { Allow: 'POST' });
+    return true;
+  }
+
+  let payload;
+  try {
+    payload = await readJsonBody(req, CONTACT_BODY_LIMIT);
+  } catch (err) {
+    sendJson(res, method, err.statusCode === 413 ? 413 : 400, {
+      error: err.statusCode === 413 ? 'Wiadomość jest za duża.' : 'Nieprawidłowe dane formularza.',
+    });
+    return true;
+  }
+
+  const validation = validateContactPayload(payload);
+  if (validation.error) {
+    sendJson(res, method, 400, { error: validation.error });
+    return true;
+  }
+
+  // Pole honeypot: wypełnione oznacza bota — odpowiadamy jak przy sukcesie, ale nic nie zapisujemy.
+  const honeypot = typeof payload.company === 'string' ? payload.company.trim() : '';
+  if (honeypot) {
+    sendJson(res, method, 200, { ok: true, delivery: 'stored' });
+    return true;
+  }
+
+  const ip = clientIpOf(req);
+  if (contactStore.countRecent(ip, CONTACT_WINDOW_MS) >= CONTACT_MAX_PER_WINDOW) {
+    sendJson(res, method, 429, {
+      error: 'Zbyt wiele wiadomości z tego adresu. Spróbuj ponownie za kilka minut.',
+    });
+    return true;
+  }
+
+  const entry = contactStore.save({ ...validation.value, ip });
+
+  let delivery = 'stored';
+  if (mailer) {
+    try {
+      await mailer(entry);
+      delivery = 'sent';
+    } catch (err) {
+      // E-mail nie wyszedł, ale wiadomość jest bezpiecznie zapisana na serwerze.
+      console.error('[ai-pierwsza-misja-pc] Nie udało się wysłać e-maila z formularza:', err.message);
+    }
+  }
+
+  sendJson(res, method, 200, { ok: true, delivery });
+  return true;
+}
 
 const SUBPAGE_NAMES = ['slowownik', 'kompendium', 'providerzy', 'linki', 'dokumentacja'];
 
@@ -124,7 +271,12 @@ export function createAppServer(options = {}) {
     options.visitFilePath || process.env.VISITS_FILE || DEFAULT_VISITS_PATH,
   );
 
-  const server = http.createServer((req, res) => {
+  const contactStore = createContactStore(
+    options.contactFilePath || process.env.CONTACT_FILE || DEFAULT_MESSAGES_PATH,
+  );
+  const mailer = options.mailer !== undefined ? options.mailer : envMailer();
+
+  const server = http.createServer(async (req, res) => {
     const method = req.method || 'GET';
 
     let pathname = '/';
@@ -136,6 +288,14 @@ export function createAppServer(options = {}) {
     }
 
     if (handleVisitRequest(pathname, req, res, method, visitCounter)) return;
+
+    try {
+      if (await handleContactRequest(pathname, req, res, method, contactStore, mailer)) return;
+    } catch (err) {
+      console.error('[ai-pierwsza-misja-pc] Failed to handle contact request:', err);
+      sendJson(res, method, 500, { error: 'Nie udało się przyjąć wiadomości.' });
+      return;
+    }
 
     if (method !== 'GET' && method !== 'HEAD') {
       sendText(res, method, 405, 'Method Not Allowed\n', { Allow: 'GET, HEAD' });

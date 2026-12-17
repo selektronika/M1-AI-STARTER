@@ -4436,6 +4436,15 @@
       flex-direction: column;
       gap: 12px;
     }
+    /* Honeypot antyspamowy — niewidoczny dla ludzi, wypełniają go boty. */
+    .contact-hp {
+      position: absolute;
+      left: -10000px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
     .contact-form-row {
       display: grid;
       grid-template-columns: 1fr;
@@ -5903,9 +5912,13 @@
           <label class="contact-label" for="contact-message">Wiadomość</label>
           <textarea id="contact-message" name="message" class="contact-textarea" rows="4" placeholder="Opisz krótko, w czym możemy pomóc i czego chcesz się nauczyć..." required></textarea>
         </div>
+        <div class="contact-hp" aria-hidden="true">
+          <label for="contact-company">Firma (zostaw puste)</label>
+          <input type="text" id="contact-company" name="company" tabindex="-1" autocomplete="off">
+        </div>
         <div id="contact-form-status" class="contact-form-status" role="status" aria-live="polite" hidden></div>
         <p class="contact-form-note">
-          Wysłanie formularza otworzy Twój program pocztowy z gotową wiadomością na adres <strong>info&#64;selektronika.pl</strong> (strona nie przesyła danych na serwer).
+          Twoja wiadomość trafi do nas bezpośrednio przez stronę — nie musisz mieć skonfigurowanego programu pocztowego. Możesz też napisać na <strong>info&#64;selektronika.pl</strong>.
         </p>
         <div class="contact-modal-footer">
           <button type="button" id="contact-modal-cancel-btn" class="btn btn-sm">Anuluj</button>
@@ -7815,6 +7828,7 @@
       var contactEmailInput = document.getElementById('contact-email');
       var contactSubjectInput = document.getElementById('contact-subject');
       var contactMessageInput = document.getElementById('contact-message');
+      var contactCompanyInput = document.getElementById('contact-company');
       var contactFormStatus = document.getElementById('contact-form-status');
       var lastContactModalInvoker = null;
 
@@ -7904,47 +7918,106 @@
         });
       }
       if (contactForm) {
-        contactForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var nameVal = contactNameInput ? contactNameInput.value.trim() : '';
-          var emailVal = contactEmailInput ? contactEmailInput.value.trim() : '';
-          var subjectVal = contactSubjectInput ? contactSubjectInput.value.trim() : '';
-          var messageVal = contactMessageInput ? contactMessageInput.value.trim() : '';
+      /* ===== KONTAKT: WYSYŁKA NA SERWER ===== */
+      function validateContactInput(input) {
+        var nameVal = String(input.name || '').trim();
+        var emailVal = String(input.email || '').trim();
+        var subjectVal = String(input.subject || '').trim();
+        var messageVal = String(input.message || '').trim();
 
-          if (!nameVal) {
-            setContactStatus('error', 'Podaj swoje imię i nazwisko.');
-            if (contactNameInput) contactNameInput.focus();
-            return;
-          }
-          if (!emailVal || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
-            setContactStatus('error', 'Podaj poprawny adres e-mail.');
-            if (contactEmailInput) contactEmailInput.focus();
-            return;
-          }
-          if (!subjectVal) {
-            setContactStatus('error', 'Wpisz temat wiadomości.');
-            if (contactSubjectInput) contactSubjectInput.focus();
-            return;
-          }
-          if (!messageVal) {
-            setContactStatus('error', 'Wpisz treść wiadomości.');
-            if (contactMessageInput) contactMessageInput.focus();
-            return;
-          }
+        if (!nameVal) return { field: 'name', message: 'Podaj swoje imię i nazwisko.' };
+        if (!emailVal || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+          return { field: 'email', message: 'Podaj poprawny adres e-mail.' };
+        }
+        if (!subjectVal) return { field: 'subject', message: 'Wpisz temat wiadomości.' };
+        if (!messageVal) return { field: 'message', message: 'Wpisz treść wiadomości.' };
+        if (messageVal.length > 5000) return { field: 'message', message: 'Wiadomość jest za długa — maks. 5000 znaków.' };
+        return null;
+      }
 
-          var finalSubject = '[M1 AI STARTER] ' + subjectVal;
-          var finalBody = 'Imię i nazwisko: ' + nameVal + '\n'
-            + 'E-mail: ' + emailVal + '\n\n'
-            + 'Wiadomość:\n' + messageVal;
-          var mailtoUrl = 'mailto:info@selektronika.pl?subject='
-            + encodeURIComponent(finalSubject)
-            + '&body='
-            + encodeURIComponent(finalBody);
+      function postContactMessage(input, handlers) {
+        var payload = {
+          name: input.name,
+          email: input.email,
+          subject: input.subject,
+          message: input.message,
+          company: input.company || ''
+        };
 
-          setContactStatus('success', 'Otwieram Twój program pocztowy z gotową wiadomością na adres info@selektronika.pl.');
-          announce('Przygotowano wiadomość e-mail do info@selektronika.pl.');
-          window.location.href = mailtoUrl;
+        return window.fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        }).then(function (response) {
+          return response.json().catch(function () { return {}; }).then(function (data) {
+            if (!response.ok || !data.ok) {
+              var reason = data.error || ('serwer odpowiedział statusem ' + response.status);
+              throw new Error(reason);
+            }
+            return data;
+          });
+        }).then(
+          function (data) { if (handlers.onSuccess) handlers.onSuccess(data); },
+          function (err) {
+            var generic = 'Nie udało się wysłać wiadomości. Spróbuj ponownie lub napisz bezpośrednio na info@selektronika.pl';
+            if (handlers.onError) handlers.onError(err && err.message ? (generic + ': ' + err.message) : generic);
+          }
+        );
+      }
+      /* ===== KONIEC KONTAKTU ===== */
+
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameVal = contactNameInput ? contactNameInput.value.trim() : '';
+        var emailVal = contactEmailInput ? contactEmailInput.value.trim() : '';
+        var subjectVal = contactSubjectInput ? contactSubjectInput.value.trim() : '';
+        var messageVal = contactMessageInput ? contactMessageInput.value.trim() : '';
+        var companyVal = contactCompanyInput ? contactCompanyInput.value.trim() : '';
+
+        var invalid = validateContactInput({
+          name: nameVal,
+          email: emailVal,
+          subject: subjectVal,
+          message: messageVal
         });
+        if (invalid) {
+          setContactStatus('error', invalid.message);
+          var focusMap = { name: contactNameInput, email: contactEmailInput, subject: contactSubjectInput, message: contactMessageInput };
+          if (focusMap[invalid.field]) focusMap[invalid.field].focus();
+          return;
+        }
+
+        var submitBtn = document.getElementById('contact-form-submit');
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Wysyłam…';
+        }
+
+        setContactStatus('', '');
+
+        postContactMessage(
+          { name: nameVal, email: emailVal, subject: subjectVal, message: messageVal, company: companyVal },
+          {
+            onSuccess: function () {
+              if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Wyślij wiadomość';
+              }
+              setContactStatus('success', 'Dziękujemy! Twoja wiadomość została wysłana. Odezwiemy się wkrótce.');
+              announce('Wiadomość kontaktowa została wysłana.');
+              contactForm.reset();
+              if (contactModalCloseX) setTimeout(closeContactModal, 1600);
+            },
+            onError: function (errorMessage) {
+              if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Wyślij wiadomość';
+              }
+              setContactStatus('error', errorMessage);
+            }
+          }
+        );
+      });
 
       /* Linki mailto budowane w JS (żeby Cloudflare email-obfuscation nie przepisywał hrefów) */
       document.addEventListener('click', function (ev) {

@@ -21,7 +21,7 @@ Interaktywna, samodzielna strona edukacyjna pierwszej misji programu **M1 AI STA
 - **Słowniczek pojęć** — klikalne pigułki „?” przy trudnych terminach z definicjami,
 - **Kompendium pojęć i narzędzi** — karty z logo (inline SVG), kategoriami, opisem „po co w kursie” i darmowym dostępem,
 - **4 zasady bezpieczeństwa** (bez subskrypcji, klucze tylko w menedżerze haseł itd.),
-- **Kartę kontaktową** (e-mail, Instagram, Facebook, formularz kontaktowy otwierający klienta poczty) i dane kontaktowe w stopce,
+- **Kartę kontaktową** (e-mail, Instagram, Facebook i działający formularz kontaktowy wysyłający wiadomość na serwer) i dane kontaktowe w stopce,
 - **Licznik odwiedzin** w stopce strony głównej — liczbę zapisuje serwer w pliku `data/visits.json`, a strona pokazuje ją po załadowaniu,
 - zapis postępu w `localStorage` (checkboxy wymagań i misji, kulki postępu gotowości).
 
@@ -58,6 +58,34 @@ Odwiedziny zlicza serwer Node (`server.mjs`), a nie przeglądarka, więc liczba 
 - Ścieżkę danych można nadpisać zmienną środowiskową `VISITS_FILE`.
 - Zliczane są wyłącznie same wejścia na stronę — bez danych osobowych, bez identyfikacji odwiedzającego.
 
+## Formularz kontaktowy — wysyłka e-maila
+
+Formularz w modalu `#contact-form` wysyła wiadomości na własny serwer (`POST /api/contact`), a następnie serwer przekazuje je na skrzynkę e-mail. Strona nigdy nie ujawnia klucza API — komunikuje się tylko z własnym backendem.
+
+| Endpoint | Działanie |
+| --- | --- |
+| `POST /api/contact` | przyjmuje JSON: `name`, `email`, `subject`, `message`, `company` |
+
+Działanie endpointu:
+
+1. waliduje dane (wymagane: imię, poprawny e-mail, temat, wiadomość; maks. 5000 znaków) — zwraca 400 z komunikatem po polsku,
+2. odrzuca boty przez pole honeypot `company` — bot dostaje 200 OK, ale wiadomość nie jest zapisywana,
+3. stosuje limit antyspamowy: 3 wiadomości z jednego IP na 10 minut (429 po przekroczeniu),
+4. **zawsze zapisuje wiadomość** w `data/messages.jsonl` (zapis atomowy, odporny na uszkodzenie pliku),
+5. jeśli skonfigurowano mailera — wysyła e-mail; przy błędzie wysyłki wiadomość i tak zostaje zapisana.
+
+Wysyłka e-maila (domyślnie wyłączona — odpowiada wtedy `{"delivery":"stored"}`):
+
+```bash
+RESEND_API_KEY=re_...     # klucz API serwisu pocztowego (Resend); bez niego wiadomości tylko lądują w pliku
+CONTACT_TO=info@selektronika.pl   # docelowa skrzynka (domyślnie info@selektronika.pl)
+CONTACT_FROM=...          # zweryfikowany nadawca w serwisie
+```
+
+Do wysyłki używany jest `RESEND_API_KEY` z API `https://api.resend.com/emails`. Zamienną na ewentualny inny serwis można wdrożyć w funkcji `envMailer()` w `server.mjs` (jako alternatywa: SMTP przez istniejącą skrzynkę).
+
+Formularz nie otwiera już programu pocztowego użytkownika — wysyła przez `fetch('/api/contact')` i pokazuje status w modalu (sukces, błąd, w trakcie wysyłania).
+
 ## Uruchomienie lokalnie
 
 ```bash
@@ -72,6 +100,8 @@ npm test                 # node --test tests/*.test.mjs
 ```
 
 Testy obejmują licznik po stronie serwera (zapis, odporność na uszkodzone dane, zapis atomowy), endpointy HTTP, obsługę podstron oraz kod klienta odpowiedzialny za pobieranie i wyświetlanie liczby (w tym ograniczenie do strony głównej).
+
+Testy formularza kontaktowego obejmują magazyn wiadomości (`contact-store.mjs`), endpoint `POST /api/contact` (walidacja, honeypot, limit antyspamowy, wiadomość o błędu mailera, 413/405) oraz kod klienta wysyłający dane z formularza przez `fetch`.
 
 ## Wersja na żywo
 
@@ -91,7 +121,12 @@ hivra-computers push ECHOPYROSIS-LINUX-001 \
 hivra-computers push ECHOPYROSIS-LINUX-001 \
   /home/bux/M1-AI-STARTER/visit-counter.mjs \
   /home/bux/ai-starter/pierwsza-misja-PC/visit-counter.mjs
+hivra-computers push ECHOPYROSIS-LINUX-001 \
+  /home/bux/M1-AI-STARTER/contact-store.mjs \
+  /home/bux/ai-starter/pierwsza-misja-PC/contact-store.mjs
 ```
+
+> Po wdrożeniu powyższych plików formularz kontaktowy na live od razu przyjmuje wiadomości (`delivery: stored`) i zapisuje je w `~/ai-starter/pierwsza-misja-PC/data/messages.jsonl`. Faktyczna wysyłka e-maila wymaga dodatkowo ustawienia `RESEND_API_KEY` (i ewentualnie `CONTACT_FROM`/`CONTACT_TO`) w środowisku procesu na porcie 3002.
 
 Potem restart procesu na porcie 3002 (watchdog podniesie go w ~30 s):
 
