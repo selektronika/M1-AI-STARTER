@@ -21,13 +21,33 @@ const CONTACT_MESSAGE_MAX = 5000;
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function envMailer() {
-  const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey) return null;
-  const to = process.env.CONTACT_TO || 'info@selektronika.pl';
-  const from = process.env.CONTACT_FROM || 'M1 AI STARTER <onboarding@resend.dev>';
+function brevoSmtpMailer(env, loadNodemailer) {
+  const to = env.CONTACT_TO || 'info@selektronika.pl';
+  const from = env.CONTACT_FROM || 'M1 AI STARTER <info@selektronika.pl>';
+
   return async function send(entry) {
-    const response = await fetch('https://api.resend.com/emails', {
+    const { default: nodemailer } = await loadNodemailer();
+    const transport = nodemailer.createTransport({
+      host: 'smtp-relay.brevo.com',
+      port: 587,
+      secure: false,
+      auth: { user: env.BREVO_SMTP_USER, pass: env.BREVO_SMTP_PASS },
+    });
+    await transport.sendMail({
+      from,
+      to,
+      subject: `[M1 AI STARTER] ${entry.subject}`,
+      text: `Imię i nazwisko: ${entry.name}\nE-mail: ${entry.email}\n\nWiadomość:\n${entry.message}`,
+      replyTo: entry.email,
+    });
+  };
+}
+
+function resendMailer(apiKey, env, fetchImpl) {
+  const to = env.CONTACT_TO || 'info@selektronika.pl';
+  const from = env.CONTACT_FROM || 'M1 AI STARTER <onboarding@resend.dev>';
+  return async function send(entry) {
+    const response = await fetchImpl('https://api.resend.com/emails', {
       method: 'POST',
       headers: {
         Authorization: `Bearer ${apiKey}`,
@@ -46,6 +66,21 @@ function envMailer() {
       throw new Error(`Mailer odpowiedział statusem ${response.status}`);
     }
   };
+}
+
+// Fabryka mailera: SMTP (Brevo) > API (Resend) > brak wysyłki (wiadomości tylko w pliku).
+// Niezależnie od konfiguracji wiadomość jest najpierw zapisywana lokalnie.
+export function createMailerFromEnv(env, deps = {}) {
+  const loadNodemailer = deps.loadNodemailer || (() => import('nodemailer'));
+  const fetchImpl = deps.fetch || fetch;
+
+  if (env.BREVO_SMTP_USER && env.BREVO_SMTP_PASS) return brevoSmtpMailer(env, loadNodemailer);
+  if (env.RESEND_API_KEY) return resendMailer(env.RESEND_API_KEY, env, fetchImpl);
+  return null;
+}
+
+function envMailer() {
+  return createMailerFromEnv(process.env);
 }
 
 function clientIpOf(req) {

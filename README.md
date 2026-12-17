@@ -74,15 +74,23 @@ Działanie endpointu:
 4. **zawsze zapisuje wiadomość** w `data/messages.jsonl` (zapis atomowy, odporny na uszkodzenie pliku),
 5. jeśli skonfigurowano mailera — wysyła e-mail; przy błędzie wysyłki wiadomość i tak zostaje zapisana.
 
-Wysyłka e-maila (domyślnie wyłączona — odpowiada wtedy `{"delivery":"stored"}`):
+Wysyłka e-maila (domyślnie wyłączona — odpowiada wtedy `{"delivery":"stored"}`). Kolejność preferencji: **SMTP Brevo → API Resend → brak wysyłki**:
 
 ```bash
-RESEND_API_KEY=re_...     # klucz API serwisu pocztowego (Resend); bez niego wiadomości tylko lądują w pliku
-CONTACT_TO=info@selektronika.pl   # docelowa skrzynka (domyślnie info@selektronika.pl)
-CONTACT_FROM=...          # zweryfikowany nadawca w serwisie
+# Opcja 1 (aktualna na live): SMTP Brevo — hasło tylko w watchdog.sh, NIGDY w repo
+BREVO_SMTP_USER=c91dfa001@smtp-brevo.com
+BREVO_SMTP_PASS=...                  # klucz SMTP z panelu Brevo (15-znakowy, nie klucz API v3)
+npm i nodemailer                     # wymagana zależność (host smtp-relay.brevo.com:587)
+
+# Opcja 2 (alternatywa): API Resend
+RESEND_API_KEY=re_...
+
+# Wspólne dla obu opcji:
+CONTACT_TO=info@selektronika.pl      # docelowa skrzynka (domyślnie info@selektronika.pl)
+CONTACT_FROM=M1 AI STARTER <info@selektronika.pl>   # zweryfikowany nadawca (domyślnie ten sam)
 ```
 
-Do wysyłki używany jest `RESEND_API_KEY` z API `https://api.resend.com/emails`. Zamienną na ewentualny inny serwis można wdrożyć w funkcji `envMailer()` w `server.mjs` (jako alternatywa: SMTP przez istniejącą skrzynkę).
+Na live zmienne ustawione są w `/home/bux/ai-starter/watchdog.sh` (boxie `ECHOPYROSIS-LINUX-001`), a `nodemailer` zainstalowany jest w katalogu aplikacji. Odpowiedź `{"ok":true,"delivery":"sent"}` oznacza, że Brevo przyjął wiadomość; `stored` — wiadomość zapisana, ale wysyłka niedostępna.
 
 Formularz nie otwiera już programu pocztowego użytkownika — wysyła przez `fetch('/api/contact')` i pokazuje status w modalu (sukces, błąd, w trakcie wysyłania).
 
@@ -126,7 +134,7 @@ hivra-computers push ECHOPYROSIS-LINUX-001 \
   /home/bux/ai-starter/pierwsza-misja-PC/contact-store.mjs
 ```
 
-> Po wdrożeniu powyższych plików formularz kontaktowy na live od razu przyjmuje wiadomości (`delivery: stored`) i zapisuje je w `~/ai-starter/pierwsza-misja-PC/data/messages.jsonl`. Faktyczna wysyłka e-maila wymaga dodatkowo ustawienia `RESEND_API_KEY` (i ewentualnie `CONTACT_FROM`/`CONTACT_TO`) w środowisku procesu na porcie 3002.
+> Po wdrożeniu powyższych plików formularz kontaktowy na live od razu przyjmuje wiadomości. Faktyczna wysyłka e-mail wymaga jeszcze: `npm install nodemailer` w katalogu aplikacji na boxie, zmiennych `BREVO_SMTP_USER`/`BREVO_SMTP_PASS` w `watchdog.sh` oraz restartu watchdoga i serwera. Serwer startuje też bez `nodemailer` (import jest leniwy) — wiadomości wtedy lądują tylko w pliku (`delivery: stored`).
 
 Potem restart procesu na porcie 3002 (watchdog podniesie go w ~30 s):
 
