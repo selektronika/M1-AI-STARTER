@@ -1,0 +1,4 @@
+# Dane zapisywane w czasie działania (licznik odwiedzin)
+data/
+node_modules/
+npm-debug.log*

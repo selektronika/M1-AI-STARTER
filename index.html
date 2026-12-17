@@ -2,7 +2,7 @@
 <html lang="pl" class="dark">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>To pierwsza misja w M1 AI STARTER — Przygotuj komputer (PC)</title>
   <meta name="description" content="Interaktywny poradnik krok po kroku przed pierwszą lekcją kursu M1 AI STARTER: przygotowanie komputera PC, słowniczek pojęć, 10 misji, kompendium narzędzi i sztuka czytania dokumentacji.">
   <meta name="theme-color" content="#0a0f1a">
@@ -10,9 +10,76 @@
   <meta property="og:description" content="Przyjazny przewodnik przed pierwszą lekcją AI: sprawdzenie komputera, klikalny słowniczek w modalu, 6 misji podstawowych, 4 opcjonalne, kompendium narzędzi i poradnik czytania dokumentacji.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
-  <meta property="og:url" content="https://m1.selektronika.pl/AI-dla-poczatkujacych/pierwsza-misja-PC">
-  <link rel="canonical" href="https://m1.selektronika.pl/AI-dla-poczatkujacych/pierwsza-misja-PC">
+  <meta property="og:site_name" content="M1 AI STARTER">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="To pierwsza misja w M1 AI STARTER — Przygotuj komputer (PC)">
+  <meta name="twitter:description" content="Polski kurs AI dla początkujących: sprawdzenie komputera, słowniczek pojęć, 10 misji i kompendium narzędzi AI.">
+  <meta property="og:url" content="https://ai-starter.selektronika.pl/AI-dla-poczatkujacych/pierwsza-misja-PC">
+  <link rel="canonical" href="https://ai-starter.selektronika.pl/AI-dla-poczatkujacych/pierwsza-misja-PC">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23047857'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='20' y='20' width='24' height='24' rx='4' fill='none' stroke='%23ffffff' stroke-width='3.5'/%3E%3Crect x='27' y='27' width='10' height='10' rx='1.5' fill='%23ffffff'/%3E%3Cpath d='M26 12v8M38 12v8M26 44v8M38 44v8M12 26h8M12 38h8M44 26h8M44 38h8' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Course",
+        "@id": "https://ai-starter.selektronika.pl/AI-dla-poczatkujacych/pierwsza-misja-PC#course",
+        "name": "M1 AI STARTER — Pierwsza misja: przygotuj komputer (PC)",
+        "description": "Interaktywny poradnik krok po kroku przed pierwszą lekcją kursu M1 AI STARTER: sprawdzenie komputera, klikalny słowniczek pojęć, 10 misji, kompendium narzędzi AI i sztuka czytania dokumentacji.",
+        "inLanguage": "pl-PL",
+        "url": "https://ai-starter.selektronika.pl/AI-dla-poczatkujacych/pierwsza-misja-PC",
+        "educationalLevel": "beginner",
+        "teaches": [
+          "Przygotowanie komputera do pracy z modelami AI",
+          "Instalacja Docker Desktop i LM Studio",
+          "Konfiguracja Cherry Studio i kluczy API",
+          "Podstawy protokołu MCP",
+          "Czytanie oficjalnej dokumentacji narzędzi AI"
+        ],
+        "about": [
+          { "@type": "Thing", "name": "Sztuczna inteligencja" },
+          { "@type": "Thing", "name": "Modele językowe (LLM)" },
+          { "@type": "Thing", "name": "Docker" },
+          { "@type": "Thing", "name": "Model Context Protocol" }
+        ],
+        "provider": {
+          "@type": "Organization",
+          "name": "Selektronika",
+          "url": "https://selektronika.pl/",
+          "email": "info@selektronika.pl",
+          "sameAs": [
+            "https://www.instagram.com/TFIHSDER",
+            "https://www.facebook.com/selektronik4"
+          ]
+        },
+        "isAccessibleForFree": true,
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "courseWorkload": "PT3H",
+          "instructor": { "@type": "Organization", "name": "Selektronika" }
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ai-starter.selektronika.pl/#website",
+        "url": "https://ai-starter.selektronika.pl/",
+        "name": "M1 AI STARTER",
+        "description": "Kurs AI dla początkujących — od przygotowania komputera do pracy z modelami.",
+        "inLanguage": "pl-PL",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Selektronika",
+          "email": "info@selektronika.pl",
+          "sameAs": [
+            "https://www.instagram.com/TFIHSDER",
+            "https://www.facebook.com/selektronik4"
+          ]
+        }
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -49,7 +116,7 @@
       --m1-lime: #3f6212;
       --m1-lime-vivid: #84cc16;
       --m1-lime-soft: rgba(132, 204, 22, 0.16);
-      --m1-cyan: #0e7490;
+      --m1-cyan: #0c6882;
       --m1-cyan-soft: rgba(6, 182, 212, 0.11);
       --m1-violet: #6d28d9;
       --m1-violet-soft: rgba(124, 58, 237, 0.10);
@@ -57,15 +124,16 @@
       --m1-magenta-soft: rgba(219, 39, 119, 0.10);
       --m1-amber: #9a4406;
       --m1-amber-soft: rgba(245, 158, 11, 0.14);
-      --m1-coral: #c2410c;
+      --m1-coral: #b23808;
       --m1-coral-soft: rgba(249, 115, 22, 0.12);
 
       /* Gradients & Ink */
       --m1-gradient: linear-gradient(135deg, #047857 0%, #0f766e 54%, #0e7490 100%);
       --m1-gradient-accent: linear-gradient(90deg, #059669 0%, #65a30d 32%, #0891b2 68%, #db2777 100%);
       --m1-gradient-violet: linear-gradient(135deg, #6d28d9 0%, #be185d 100%);
-      --m1-gradient-warm: linear-gradient(135deg, #c2410c 0%, #be185d 100%);
+      --m1-gradient-warm: linear-gradient(135deg, #b23808 0%, #be185d 100%);
       --m1-on-accent: #ffffff;
+      --m1-on-gradient: #ffffff;
 
       /* Status */
       --m1-success: #047857;
@@ -78,6 +146,7 @@
       /* Surfaces, Shadows & Code */
       --m1-shadow: 0 10px 28px -14px rgba(13, 35, 26, 0.11), 0 2px 6px -2px rgba(13, 35, 26, 0.05);
       --m1-shadow-hover: 0 18px 38px -16px rgba(4, 120, 87, 0.20), 0 4px 12px -4px rgba(13, 35, 26, 0.06);
+      --m1-shadow-modal: 0 28px 68px -18px rgba(4, 22, 16, 0.35);
       --m1-header-bg: rgba(242, 247, 244, 0.86);
       --m1-code-bg: #ecf4ef;
       --m1-code-text: #0d231a;
@@ -108,9 +177,9 @@
       --m1-lime-soft: rgba(163, 230, 53, 0.15);
       --m1-cyan: #2dd4bf;
       --m1-cyan-soft: rgba(45, 212, 191, 0.14);
-      --m1-violet: #c084fc;
+      --m1-violet: #caa0fd;
       --m1-violet-soft: rgba(192, 132, 252, 0.15);
-      --m1-magenta: #f472b6;
+      --m1-magenta: #f682c0;
       --m1-magenta-soft: rgba(244, 114, 182, 0.15);
       --m1-amber: #fbbf24;
       --m1-amber-soft: rgba(251, 191, 36, 0.15);
@@ -121,13 +190,14 @@
       --m1-gradient: linear-gradient(135deg, #047857 0%, #0f766e 52%, #0e7490 100%);
       --m1-gradient-accent: linear-gradient(90deg, #10b981 0%, #a3e635 32%, #2dd4bf 66%, #f472b6 100%);
       --m1-gradient-violet: linear-gradient(135deg, #6d28d9 0%, #be185d 100%);
-      --m1-gradient-warm: linear-gradient(135deg, #c2410c 0%, #be185d 100%);
+      --m1-gradient-warm: linear-gradient(135deg, #b23808 0%, #be185d 100%);
       --m1-on-accent: #041e15;
+      --m1-on-gradient: #ffffff;
 
       /* Status */
       --m1-success: #34d399;
       --m1-warning: #fbbf24;
-      --m1-danger: #fb7185;
+      --m1-danger: #fc8396;
       --m1-success-soft: rgba(52, 211, 153, 0.15);
       --m1-warning-soft: rgba(251, 191, 36, 0.15);
       --m1-danger-soft: rgba(251, 113, 133, 0.15);
@@ -135,6 +205,7 @@
       /* Surfaces, Shadows & Code */
       --m1-shadow: 0 14px 36px -16px rgba(0, 0, 0, 0.65), 0 2px 8px -2px rgba(0, 0, 0, 0.38);
       --m1-shadow-hover: 0 20px 44px -16px rgba(16, 185, 129, 0.24), 0 4px 14px -4px rgba(0, 0, 0, 0.48);
+      --m1-shadow-modal: 0 28px 68px -18px rgba(2, 10, 7, 0.72);
       --m1-header-bg: rgba(7, 19, 15, 0.86);
       --m1-code-bg: #091712;
       --m1-code-text: #dcfce7;
@@ -156,6 +227,7 @@
       font-feature-settings: "cv02", "cv03", "cv04", "cv11";
       scroll-behavior: smooth;
       -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
     }
 
     body {
@@ -179,7 +251,7 @@
     }
 
     *:focus-visible {
-      outline: 2.5px solid var(--m1-green-vivid);
+      outline: 2.5px solid var(--m1-green);
       outline-offset: 2px;
     }
 
@@ -193,15 +265,25 @@
       background: color-mix(in srgb, var(--m1-green) 55%, var(--m1-border));
     }
 
+    a, button, input, select, textarea, label, [role="button"], .prereq-card, .task-card-head-btn, .glossary-chip-card {
+      touch-action: manipulation;
+    }
+
+    a, button, label, .prereq-card {
+      -webkit-tap-highlight-color: color-mix(in srgb, var(--m1-green-vivid) 22%, transparent);
+    }
+
     a {
       color: var(--m1-green);
       text-decoration: none;
       transition: color 150ms ease;
     }
-    a:hover {
-      color: var(--m1-cyan);
-      text-decoration: underline;
-      text-underline-offset: 3px;
+    @media (hover: hover) {
+      a:hover {
+        color: var(--m1-cyan);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
     }
 
     code, pre {
@@ -228,7 +310,7 @@
       padding: 12px 20px;
       border-radius: 12px;
       background: var(--m1-gradient);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       font-weight: 700;
       font-size: 0.9rem;
       box-shadow: var(--m1-shadow-hover);
@@ -237,7 +319,7 @@
     .skip-link:focus {
       top: 14px;
       text-decoration: none;
-      color: #ffffff;
+      color: var(--m1-on-gradient);
     }
 
     /* Container */
@@ -263,6 +345,9 @@
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--m1-border);
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-left: env(safe-area-inset-left, 0px);
+      padding-right: env(safe-area-inset-right, 0px);
     }
 
     .header-inner {
@@ -293,7 +378,7 @@
       height: 40px;
       border-radius: 13px;
       background: var(--m1-gradient);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -305,20 +390,20 @@
       display: flex;
       flex-direction: column;
       gap: 2px;
-      line-height: 1.2;
+      line-height: 1.35;
     }
 
     .brand-top {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       flex-wrap: nowrap;
       min-width: 0;
     }
 
     .brand-name {
       font-weight: 800;
-      font-size: 0.98rem;
+      font-size: 1.1rem;
       letter-spacing: -0.015em;
       color: var(--m1-text-primary);
       white-space: nowrap;
@@ -327,34 +412,65 @@
     }
 
     .brand-sub {
-      font-size: 0.77rem;
+      font-size: 0.84rem;
+      line-height: 1.28;
       color: var(--m1-text-muted);
       display: none;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow-wrap: break-word;
     }
     @media (min-width: 560px) {
       .brand-sub { display: block; }
     }
+    @media (min-width: 1120px) {
+      .brand-sub {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
 
     .badge-mission {
       flex-shrink: 0;
-      font-size: 0.66rem;
+      font-size: 0.72rem;
       font-weight: 800;
       letter-spacing: 0.06em;
       padding: 3px 9px;
       border-radius: 9999px;
       background: var(--m1-gradient-warm);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       text-transform: uppercase;
       box-shadow: 0 4px 12px -4px color-mix(in srgb, var(--m1-coral) 50%, transparent);
+    }
+
+    .brand-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .header-course-pill {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+    @media (min-width: 820px) and (max-width: 1039px) {
+      .header-course-pill {
+        font-size: 0.68rem;
+        padding: 2px 7px;
+        letter-spacing: -0.015em;
+      }
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       flex-shrink: 0;
     }
 
@@ -410,6 +526,12 @@
     .btn:active {
       transform: translateY(1px);
     }
+    .btn svg,
+    .kpi-card-link svg,
+    .anchor-link svg {
+      display: block;
+      flex-shrink: 0;
+    }
     .btn-sm {
       min-height: 36px;
       padding: 0 14px;
@@ -418,7 +540,7 @@
     }
     .btn-primary {
       background: var(--m1-gradient);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       border-color: transparent;
       box-shadow: 0 8px 20px -8px color-mix(in srgb, var(--m1-green-vivid) 55%, transparent);
     }
@@ -426,7 +548,7 @@
       background: var(--m1-gradient);
       filter: brightness(1.06);
       border-color: transparent;
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       box-shadow: 0 10px 24px -8px color-mix(in srgb, var(--m1-green-vivid) 65%, transparent);
     }
     .btn-danger-ghost {
@@ -457,8 +579,11 @@
       .header-btn-label { display: inline; }
     }
     .header-actions .btn {
-      min-height: 42px;
-      padding: 0 14px;
+      min-height: 38px;
+      padding: 0 12px;
+      font-size: 0.8rem;
+      gap: 6px;
+      border-radius: 10px;
     }
     #btn-theme:hover {
       border-color: color-mix(in srgb, var(--m1-amber) 60%, var(--m1-border));
@@ -468,7 +593,7 @@
       .header-actions .btn {
         min-width: 44px;
         min-height: 44px;
-        padding: 0 11px;
+        padding: 0 9px;
       }
     }
 
@@ -533,18 +658,175 @@
 
     .hero-head-row {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px 16px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
       margin-bottom: 14px;
     }
 
-    .hero-badges {
+    .hero-meta-row {
+      width: 100%;
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      row-gap: 8px;
+      column-gap: 4px;
+    }
+
+    .hero-badges-group {
+      display: flex;
+      align-items: center;
       gap: 8px;
       margin: 0;
+    }
+    .hero-badges-group--left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+      order: 1;
+    }
+    .hero-badges-group--right {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 4px;
+      order: 2;
+      margin-left: 0;
+    }
+    @media (max-width: 599px) {
+      .hero-meta-row .pill {
+        /* Czytelny rozmiar (10.9px) + zwarte paddingi, aby etykiety miescily sie
+           w jednej linii na telefonach. Font nie schodzi ponizej 0.68rem. */
+        font-size: 0.68rem;
+        padding: 2px 6px;
+        letter-spacing: -0.015em;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+    }
+    @media (max-width: 365px) {
+      .hero-meta-row {
+        column-gap: 3px;
+      }
+      .hero-badges-group--right {
+        gap: 3px;
+      }
+      .hero-meta-row .pill {
+        padding: 2px 5px;
+      }
+    }
+    @media (min-width: 480px) and (max-width: 599px) {
+      .hero-badges-group--right {
+        gap: 6px;
+      }
+      .hero-meta-row .pill {
+        padding: 3px 8px;
+        letter-spacing: -0.01em;
+      }
+    }
+    @media (min-width: 600px) and (max-width: 719px) {
+      .hero-meta-row {
+        flex-wrap: nowrap;
+        row-gap: 8px;
+        column-gap: 8px;
+      }
+      .hero-badges-group--left {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        width: auto;
+        order: 0;
+        gap: 6px;
+      }
+      .hero-badges-group--right {
+        order: 0;
+        margin-left: auto;
+        gap: 6px;
+      }
+      .hero-meta-row .pill {
+        font-size: 0.7rem;
+        padding: 0 8px;
+        min-height: 28px;
+        height: 28px;
+        letter-spacing: -0.015em;
+        white-space: nowrap;
+      }
+    }
+    @media (min-width: 720px) and (max-width: 899px) {
+      .hero-meta-row {
+        flex-wrap: nowrap;
+        row-gap: 8px;
+        column-gap: 8px;
+      }
+      .hero-badges-group--left {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        width: auto;
+        order: 0;
+        gap: 6px;
+      }
+      .hero-badges-group--right {
+        order: 0;
+        margin-left: auto;
+        gap: 6px;
+      }
+      .hero-meta-row .pill {
+        font-size: 0.74rem;
+        padding: 0 10px;
+        min-height: 30px;
+        height: 30px;
+        white-space: nowrap;
+      }
+    }
+    @media (min-width: 900px) {
+      .hero-meta-row {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .hero-badges-group--left {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        width: auto;
+        order: 0;
+        flex-shrink: 0;
+        gap: 8px;
+      }
+      .hero-badges-group--right {
+        order: 0;
+        flex-wrap: nowrap;
+        flex-shrink: 0;
+        gap: 8px;
+        margin-left: auto;
+        padding-left: 10px;
+        border-left: 1px solid color-mix(in srgb, var(--m1-border) 80%, transparent);
+      }
+      .hero-meta-row .pill {
+        min-height: 30px;
+        height: 30px;
+        padding: 0 11px;
+        white-space: nowrap;
+      }
+    }
+    @media (min-width: 900px) and (max-width: 1039px) {
+      .hero-meta-row,
+      .hero-badges-group--left,
+      .hero-badges-group--right {
+        gap: 6px;
+      }
+      .hero-badges-group--right {
+        padding-left: 8px;
+      }
+      .hero-meta-row .pill {
+        font-size: 0.72rem;
+        padding: 0 8px;
+        letter-spacing: -0.01em;
+      }
     }
 
     .pill {
@@ -575,17 +857,22 @@
       border-color: color-mix(in srgb, var(--m1-success) 42%, transparent);
       color: var(--m1-success);
     }
-    .hero-badges .pill:nth-child(1) {
+    .pill-amber {
+      background: var(--m1-amber-soft);
+      border-color: color-mix(in srgb, var(--m1-amber) 40%, transparent);
+      color: var(--m1-amber);
+    }
+    .hero-badges-group--left > .pill {
       background: var(--m1-green-soft);
       border-color: color-mix(in srgb, var(--m1-green) 40%, transparent);
       color: var(--m1-green);
     }
-    .hero-badges .pill:nth-child(2) {
+    .hero-badges-group--right .pill:nth-child(1) {
       background: var(--m1-magenta-soft);
       border-color: color-mix(in srgb, var(--m1-magenta) 38%, transparent);
       color: var(--m1-magenta);
     }
-    .hero-badges .pill:nth-child(3) {
+    .hero-badges-group--right .pill:nth-child(2) {
       background: var(--m1-lime-soft);
       border-color: color-mix(in srgb, var(--m1-lime) 38%, transparent);
       color: var(--m1-lime);
@@ -593,11 +880,14 @@
 
     .hero-title {
       margin: 0;
-      font-size: clamp(1.36rem, 1.15rem + 1.1vw, 1.88rem);
+      font-size: clamp(1.2rem, 1.02rem + 0.85vw, 1.66rem);
       font-weight: 800;
-      line-height: 1.2;
+      line-height: 1.24;
       letter-spacing: -0.025em;
       color: var(--m1-text-primary);
+      text-wrap: balance;
+      overflow-wrap: break-word;
+      max-width: 100%;
     }
 
     .hero-lead {
@@ -625,13 +915,15 @@
       display: grid;
       grid-template-columns: 1fr;
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 0;
+      align-items: stretch;
     }
     @media (min-width: 640px) {
       .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     }
     @media (min-width: 960px) {
-      .kpi-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.18fr); gap: 16px; }
+      .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .kpi-grid .kpi-hint { min-height: 1.6em; }
     }
 
     .kpi-card {
@@ -640,11 +932,11 @@
       border-radius: 16px;
       border: 1px solid var(--m1-border);
       background: var(--m1-elevated);
-      padding: 15px 17px;
+      padding: 16px 18px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 7px;
+      justify-content: flex-start;
+      gap: 8px;
       min-width: 0;
       transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
     }
@@ -658,15 +950,15 @@
       background: var(--m1-green-vivid);
     }
     .kpi-card:nth-child(1) {
-      background: color-mix(in srgb, var(--m1-green-soft) 45%, var(--m1-elevated));
-      border-color: color-mix(in srgb, var(--m1-green) 28%, var(--m1-border));
+      background: var(--m1-elevated);
+      border-color: var(--m1-border);
     }
     .kpi-card:nth-child(1)::before {
       background: linear-gradient(90deg, var(--m1-green-vivid), var(--m1-lime-vivid));
     }
     .kpi-card:nth-child(2) {
-      background: color-mix(in srgb, var(--m1-violet-soft) 42%, var(--m1-elevated));
-      border-color: color-mix(in srgb, var(--m1-violet) 28%, var(--m1-border));
+      background: var(--m1-elevated);
+      border-color: var(--m1-border);
     }
     .kpi-card:nth-child(2)::before {
       background: linear-gradient(90deg, var(--m1-cyan), var(--m1-violet));
@@ -675,13 +967,222 @@
       transform: translateY(-2px);
       box-shadow: var(--m1-shadow);
     }
-
-    .kpi-top-line {
+    .kpi-card-body {
       display: flex;
-      align-items: baseline;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px dashed color-mix(in srgb, var(--m1-border) 85%, transparent);
+      min-height: 62px;
+    }
+    .kpi-card-desc {
+      margin: 0;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: var(--m1-text-secondary);
+    }
+    .kpi-card-desc strong {
+      color: var(--m1-text-primary);
+      font-weight: 700;
+    }
+    .kpi-card-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed color-mix(in srgb, var(--m1-border) 78%, transparent);
+      display: flex;
+      align-items: center;
       justify-content: space-between;
       gap: 8px;
       flex-wrap: wrap;
+    }
+    .kpi-card-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 34px;
+      padding: 5px 12px;
+      border-radius: 10px;
+      border: 1px solid color-mix(in srgb, var(--m1-green) 36%, var(--m1-border));
+      background: var(--m1-green-soft);
+      color: var(--m1-green);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      line-height: 1.3;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 120ms ease;
+    }
+    .kpi-card-link:hover {
+      background: color-mix(in srgb, var(--m1-green) 22%, transparent);
+      border-color: var(--m1-green);
+      text-decoration: none;
+      color: var(--m1-text-primary);
+    }
+    .kpi-card-link:active {
+      transform: translateY(1px);
+    }
+    .kpi-contact-desc {
+      margin: 0;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: var(--m1-text-secondary);
+    }
+    /* === CTA WEJŚCIOWE W HERO (kompaktowy styl rodziny pill) === */
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+    }
+    .btn.btn-hero-start,
+    .btn.btn-hero-secondary {
+      min-height: 32px;
+      padding: 5px 13px;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      line-height: 1.35;
+      box-shadow: none;
+      white-space: nowrap;
+      max-width: 100%;
+    }
+    @media (min-width: 900px) {
+      .hero-cta-row {
+        order: 0;
+        flex-basis: auto;
+        flex-wrap: nowrap;
+        flex-shrink: 0;
+        gap: 8px;
+      }
+      .btn.btn-hero-start,
+      .btn.btn-hero-secondary {
+        min-height: 30px;
+        height: 30px;
+        padding: 0 12px;
+        font-size: 0.78rem;
+      }
+    }
+    @media (min-width: 900px) and (max-width: 1039px) {
+      .hero-cta-row {
+        gap: 6px;
+      }
+      .btn.btn-hero-start,
+      .btn.btn-hero-secondary {
+        font-size: 0.73rem;
+        padding: 0 9px;
+        letter-spacing: -0.01em;
+      }
+    }
+    @media (min-width: 720px) and (max-width: 899px) {
+      .hero-cta-row {
+        order: 0;
+        flex-basis: auto;
+        flex-wrap: nowrap;
+        gap: 6px;
+      }
+      .btn.btn-hero-start,
+      .btn.btn-hero-secondary {
+        min-height: 30px;
+        height: 30px;
+        padding: 0 10px;
+        font-size: 0.75rem;
+      }
+    }
+    @media (min-width: 600px) and (max-width: 719px) {
+      .hero-cta-row {
+        order: 0;
+        flex-basis: auto;
+        flex-wrap: nowrap;
+        gap: 6px;
+      }
+      .btn.btn-hero-start,
+      .btn.btn-hero-secondary {
+        min-height: 28px;
+        height: 28px;
+        padding: 0 8px;
+        font-size: 0.72rem;
+        letter-spacing: -0.015em;
+      }
+    }
+    @media (min-width: 480px) and (max-width: 599px) {
+      .hero-cta-row {
+        gap: 6px;
+      }
+      .btn.btn-hero-start,
+      .btn.btn-hero-secondary {
+        font-size: 0.76rem;
+        padding: 4px 11px;
+      }
+    }
+    @media (max-width: 479px) {
+      .hero-cta-row {
+        gap: 6px;
+      }
+      .btn.btn-hero-start,
+      .btn.btn-hero-secondary {
+        font-size: 0.72rem;
+        padding: 4px 8px;
+        letter-spacing: -0.015em;
+        min-height: 32px;
+      }
+    }
+    @media (max-width: 419px) {
+      .hero-cta-row {
+        gap: 4px;
+      }
+      .btn.btn-hero-start,
+      .btn.btn-hero-secondary {
+        font-size: 0.67rem;
+        padding: 4px 5px;
+        letter-spacing: -0.025em;
+      }
+    }
+    .btn.btn-hero-start {
+      background: var(--m1-green-soft);
+      color: var(--m1-green);
+      border: 1px solid color-mix(in srgb, var(--m1-green) 42%, transparent);
+      font-weight: 700;
+    }
+    .btn.btn-hero-start:hover {
+      background: color-mix(in srgb, var(--m1-green) 22%, transparent);
+      border-color: var(--m1-green);
+      color: var(--m1-text-primary);
+      text-decoration: none;
+      box-shadow: none;
+      filter: none;
+      transform: translateY(-1px);
+    }
+    .btn.btn-hero-secondary {
+      background: var(--m1-elevated);
+      color: var(--m1-text-secondary);
+      border: 1px solid var(--m1-border);
+      font-weight: 600;
+    }
+    .btn.btn-hero-secondary:hover {
+      background: var(--m1-cyan-soft);
+      border-color: color-mix(in srgb, var(--m1-cyan) 42%, transparent);
+      color: var(--m1-cyan);
+      text-decoration: none;
+      box-shadow: none;
+    }
+    a.hero-start-arrow {
+      color: var(--m1-text-secondary);
+      font-size: 0.82rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    a.hero-start-arrow:hover { color: var(--m1-cyan); }
+
+    .kpi-top-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-height: 28px;
     }
     .kpi-label {
       font-size: 0.72rem;
@@ -691,13 +1192,14 @@
       color: var(--m1-text-muted);
     }
     .kpi-value {
-      font-size: clamp(1.04rem, 0.98rem + 0.25vw, 1.16rem);
+      font-size: clamp(1.02rem, 0.98rem + 0.22vw, 1.12rem);
       font-weight: 800;
       color: var(--m1-text-primary);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 6px;
+      line-height: 1.25;
     }
     .kpi-card:nth-child(1) .kpi-value { color: var(--m1-green); }
     .kpi-card:nth-child(2) .kpi-value { color: var(--m1-violet); }
@@ -705,34 +1207,28 @@
     .kpi-hint {
       font-size: 0.78rem;
       color: var(--m1-text-secondary);
-      line-height: 1.4;
+      line-height: 1.42;
+      min-height: 22px;
     }
     .kpi-meta-line {
-      font-size: 0.76rem;
-      color: var(--m1-text-muted);
-      line-height: 1.38;
-      padding-top: 6px;
-      border-top: 1px dashed color-mix(in srgb, var(--m1-border) 85%, transparent);
+      font-size: 0.78rem;
+      color: var(--m1-text-secondary);
+      line-height: 1.45;
     }
     .kpi-meta-line strong {
       color: var(--m1-text-primary);
       font-weight: 700;
     }
+    #kpi-prereq-val {
+      white-space: nowrap;
+    }
 
-    /* Highlighted Contact KPI Card */
+    /* Subtle Accent Contact KPI Card (visually balanced with cards 1 & 2) */
     .kpi-card.kpi-card-contact {
-      background:
-        radial-gradient(240px 140px at 100% 0%, color-mix(in srgb, var(--m1-magenta) 18%, transparent), transparent 72%),
-        radial-gradient(220px 140px at 0% 100%, color-mix(in srgb, var(--m1-cyan) 16%, transparent), transparent 72%),
-        linear-gradient(135deg,
-          color-mix(in srgb, var(--m1-green-vivid) 15%, var(--m1-card)) 0%,
-          color-mix(in srgb, var(--m1-cyan) 11%, var(--m1-card)) 56%,
-          color-mix(in srgb, var(--m1-violet) 11%, var(--m1-card)) 100%);
-      border: 1.5px solid color-mix(in srgb, var(--m1-green-vivid) 58%, var(--m1-cyan));
-      box-shadow:
-        0 12px 28px -14px color-mix(in srgb, var(--m1-green-vivid) 42%, transparent),
-        0 0 0 1px color-mix(in srgb, var(--m1-green-vivid) 16%, transparent) inset;
-      justify-content: space-between;
+      background: color-mix(in srgb, var(--m1-green-soft) 32%, var(--m1-elevated));
+      border: 1px solid color-mix(in srgb, var(--m1-green) 32%, var(--m1-border));
+      box-shadow: none;
+      justify-content: flex-start;
       gap: 8px;
     }
     @media (min-width: 640px) and (max-width: 959px) {
@@ -741,14 +1237,12 @@
       }
     }
     .kpi-card.kpi-card-contact::before {
-      height: 4px;
-      background: var(--m1-gradient-accent);
+      height: 3px;
+      background: linear-gradient(90deg, var(--m1-green-vivid), var(--m1-cyan));
     }
     .kpi-card.kpi-card-contact:hover {
-      border-color: var(--m1-green-vivid);
-      box-shadow:
-        0 16px 34px -14px color-mix(in srgb, var(--m1-green-vivid) 52%, transparent),
-        0 0 0 1px color-mix(in srgb, var(--m1-green-vivid) 26%, transparent) inset;
+      border-color: color-mix(in srgb, var(--m1-green) 52%, var(--m1-border));
+      box-shadow: var(--m1-shadow);
     }
     .kpi-contact-head {
       display: flex;
@@ -756,24 +1250,26 @@
       justify-content: space-between;
       gap: 8px;
       flex-wrap: wrap;
+      min-height: 28px;
     }
     .kpi-contact-title {
-      font-size: 0.96rem;
-      font-weight: 800;
-      letter-spacing: -0.015em;
-      color: var(--m1-text-primary);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--m1-text-muted);
     }
     .kpi-contact-badge {
       display: inline-flex;
       align-items: center;
-      font-size: 0.66rem;
+      font-size: 0.7rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      padding: 2px 8px;
+      padding: 2px 9px;
       border-radius: 9999px;
-      background: color-mix(in srgb, var(--m1-green-vivid) 18%, var(--m1-card));
-      border: 1px solid color-mix(in srgb, var(--m1-green-vivid) 44%, transparent);
+      background: var(--m1-green-soft);
+      border: 1px solid color-mix(in srgb, var(--m1-green) 38%, transparent);
       color: var(--m1-green);
     }
     .kpi-contact-links {
@@ -785,7 +1281,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--m1-text-primary);
       text-decoration: none;
@@ -808,8 +1304,8 @@
       gap: 8px;
       flex-wrap: wrap;
       margin-top: auto;
-      padding-top: 6px;
-      border-top: 1px dashed color-mix(in srgb, var(--m1-green) 32%, var(--m1-border));
+      padding-top: 10px;
+      border-top: 1px dashed color-mix(in srgb, var(--m1-border) 78%, transparent);
     }
     .social-icon-group {
       display: inline-flex;
@@ -820,9 +1316,9 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 30px;
-      height: 30px;
-      border-radius: 9px;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
       border: 1px solid color-mix(in srgb, var(--m1-green) 32%, var(--m1-border));
       background: color-mix(in srgb, var(--m1-card) 82%, transparent);
       color: var(--m1-text-primary);
@@ -841,26 +1337,95 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      min-height: 30px;
-      padding: 4px 12px;
-      border-radius: 9px;
-      border: 1px solid transparent;
-      background: var(--m1-gradient);
-      color: #ffffff;
+      min-height: 34px;
+      padding: 5px 12px;
+      border-radius: 10px;
+      border: 1px solid color-mix(in srgb, var(--m1-green) 36%, var(--m1-border));
+      background: var(--m1-green-soft);
+      color: var(--m1-green);
       font-family: inherit;
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       font-weight: 700;
+      line-height: 1.3;
       cursor: pointer;
       white-space: nowrap;
-      box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--m1-green-vivid) 58%, transparent);
-      transition: filter 140ms ease, transform 120ms ease, box-shadow 140ms ease;
+      box-shadow: none;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 120ms ease;
     }
     .contact-open-btn:hover {
-      filter: brightness(1.08);
-      box-shadow: 0 8px 20px -6px color-mix(in srgb, var(--m1-green-vivid) 70%, transparent);
+      background: color-mix(in srgb, var(--m1-green) 22%, transparent);
+      border-color: var(--m1-green);
+      color: var(--m1-text-primary);
     }
     .contact-open-btn:active {
       transform: translateY(1px);
+    }
+
+    /* Integrated Pre-start Safety & Warnings Block (before Zadanie 0) */
+    .prestart-safety-section {
+      margin-bottom: 24px;
+      scroll-margin-top: 84px;
+    }
+    .prestart-safety-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 1px solid color-mix(in srgb, var(--m1-warning) 36%, var(--m1-border));
+      background: color-mix(in srgb, var(--m1-amber-soft) 42%, var(--m1-card));
+      box-shadow: var(--m1-shadow);
+      padding: 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+    @media (min-width: 640px) {
+      .prestart-safety-card { padding: 20px 26px; }
+    }
+    .prestart-safety-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--m1-warning), var(--m1-coral));
+      pointer-events: none;
+    }
+    .prestart-safety-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .prestart-safety-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--m1-warning-soft);
+      border: 1px solid color-mix(in srgb, var(--m1-warning) 42%, transparent);
+      color: var(--m1-warning);
+      flex-shrink: 0;
+    }
+    .prestart-safety-heading {
+      margin: 0;
+      font-size: clamp(0.98rem, 0.92rem + 0.3vw, 1.12rem);
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      color: var(--m1-text-primary);
+      text-wrap: balance;
+    }
+    .prestart-callout {
+      margin: 0;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid color-mix(in srgb, var(--m1-warning) 34%, var(--m1-border));
+      border-left: 3.5px solid var(--m1-warning);
+      background: color-mix(in srgb, var(--m1-card) 82%, transparent);
     }
 
     .safety-inline-row {
@@ -871,16 +1436,16 @@
       width: 100%;
       max-width: 100%;
       min-width: 0;
-      padding: 8px 10px;
+      padding: 10px 12px;
       border-radius: 14px;
-      background: color-mix(in srgb, var(--m1-amber-soft) 65%, var(--m1-elevated));
-      border: 1px solid color-mix(in srgb, var(--m1-warning) 30%, var(--m1-border));
+      background: color-mix(in srgb, var(--m1-card) 70%, transparent);
+      border: 1px solid color-mix(in srgb, var(--m1-warning) 28%, var(--m1-border));
     }
     .safety-inline-label {
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      font-size: clamp(0.66rem, 0.63rem + 0.08vw, 0.7rem);
+      font-size: clamp(0.7rem, 0.67rem + 0.08vw, 0.75rem);
       font-weight: 800;
       color: var(--m1-warning);
       text-transform: uppercase;
@@ -896,7 +1461,7 @@
       flex: 0 1 auto;
       min-width: 0;
       max-width: 100%;
-      font-size: clamp(0.67rem, 0.63rem + 0.14vw, 0.73rem);
+      font-size: clamp(0.78rem, 0.74rem + 0.1vw, 0.84rem);
       font-weight: 600;
       letter-spacing: -0.012em;
       padding: 4px 9px;
@@ -918,14 +1483,14 @@
         padding: 7px 10px;
       }
       .safety-inline-label {
-        font-size: 0.65rem;
+        font-size: 0.72rem;
         margin-right: 0;
       }
       .safety-pill {
         flex: 0 1 auto;
         min-width: 0;
-        font-size: clamp(0.61rem, 0.34rem + 0.21vw, 0.65rem);
-        padding: 3px 7px;
+        font-size: clamp(0.8rem, 0.76rem + 0.08vw, 0.85rem);
+        padding: 5px 10px;
         border-radius: 14px;
         white-space: normal;
         overflow-wrap: break-word;
@@ -1020,7 +1585,7 @@
     .term-tooltip-hint {
       display: block;
       margin-top: 8px;
-      font-size: 0.74rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--m1-green);
     }
@@ -1080,7 +1645,7 @@
     .progress-sub {
       font-weight: 500;
       color: var(--m1-text-muted);
-      font-size: 0.74rem;
+      font-size: 0.8rem;
     }
 
     .progress-track {
@@ -1123,6 +1688,12 @@
       flex-direction: column;
       gap: 7px;
     }
+    .search-box {
+      position: relative;
+      flex: 0 0 auto;
+      width: 100%;
+      min-width: 0;
+    }
     @media (min-width: 960px) {
       .controls-row {
         flex-direction: row;
@@ -1130,12 +1701,10 @@
         justify-content: space-between;
         gap: 8px;
       }
-    }
-
-    .search-box {
-      position: relative;
-      flex: 1 1 220px;
-      min-width: 0;
+      .search-box {
+        flex: 1 1 220px;
+        width: auto;
+      }
     }
     .search-icon {
       position: absolute;
@@ -1163,8 +1732,8 @@
     .search-input:focus {
       border-color: var(--m1-green);
       background: var(--m1-card);
-      outline: none;
-      box-shadow: 0 0 0 3px color-mix(in srgb, var(--m1-green-vivid) 24%, transparent);
+      outline: 2px solid transparent;
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--m1-green) 28%, transparent);
     }
     .search-meta {
       position: absolute;
@@ -1214,6 +1783,7 @@
       align-items: center;
       gap: 5px;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       padding: 1px 0;
       scrollbar-width: thin;
       max-width: 100%;
@@ -1238,10 +1808,13 @@
       color: var(--m1-green);
       background: color-mix(in srgb, var(--m1-green-soft) 55%, var(--m1-elevated));
     }
+    .filter-btn:active {
+      transform: translateY(1px);
+    }
     .filter-btn[aria-pressed="true"] {
       background: var(--m1-gradient);
       border-color: transparent;
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--m1-green-vivid) 55%, transparent);
     }
     .glossary-filter-btn[aria-pressed="true"] {
@@ -1285,6 +1858,7 @@
       align-items: center;
       gap: 4px;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       scrollbar-width: thin;
       max-width: 100%;
       min-width: 0;
@@ -1292,7 +1866,7 @@
     }
     .anchor-label {
       flex-shrink: 0;
-      font-size: 0.65rem;
+      font-size: 0.72rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -1342,7 +1916,7 @@
 
     /* Sections */
     .page-section {
-      margin-bottom: 44px;
+      margin-bottom: 40px;
       scroll-margin-top: 196px;
     }
     @media (max-width: 899px) {
@@ -1355,7 +1929,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
     .section-title-group {
       display: flex;
@@ -1367,8 +1941,10 @@
       margin: 0;
       font-size: clamp(1.2rem, 1.9vw, 1.42rem);
       font-weight: 800;
+      line-height: 1.28;
       letter-spacing: -0.02em;
       color: var(--m1-text-primary);
+      text-wrap: balance;
     }
     .section-counter {
       font-size: 0.8rem;
@@ -1380,7 +1956,7 @@
       background: var(--m1-card);
     }
     .section-intro {
-      margin: 0 0 18px 0;
+      margin: 0 0 20px 0;
       font-size: 0.95rem;
       line-height: 1.68;
       color: var(--m1-text-secondary);
@@ -1426,7 +2002,7 @@
       padding: 4px 12px;
       border-radius: 9999px;
       background: var(--m1-gradient);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       font-size: 0.75rem;
       font-weight: 800;
       letter-spacing: 0.03em;
@@ -1436,8 +2012,10 @@
       margin: 0;
       font-size: clamp(1.08rem, 0.98rem + 0.42vw, 1.24rem);
       font-weight: 800;
+      line-height: 1.3;
       color: var(--m1-text-primary);
       letter-spacing: -0.015em;
+      text-wrap: balance;
     }
     .z0-header-actions {
       display: flex;
@@ -1594,9 +2172,9 @@
     }
     .prereq-status {
       flex-shrink: 0;
-      font-size: 0.7rem;
+      font-size: 0.8rem;
       font-weight: 700;
-      padding: 3px 10px;
+      padding: 5px 11px;
       border-radius: 9999px;
       border: 1px solid color-mix(in srgb, var(--m1-warning) 40%, transparent);
       background: var(--m1-warning-soft);
@@ -1627,6 +2205,7 @@
       flex-direction: column;
       gap: 6px;
       min-width: 0;
+      max-width: 100%;
     }
     .ps-cmd-label {
       font-size: 0.74rem;
@@ -1665,10 +2244,12 @@
       font-size: 0.82rem;
       color: var(--m1-code-text);
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       white-space: nowrap;
       scrollbar-width: thin;
       flex: 1;
       min-width: 0;
+      max-width: 100%;
     }
     .ps-copy-btn {
       display: inline-flex;
@@ -1746,7 +2327,7 @@
     }
     .glossary-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 215px), 1fr));
       gap: 12px;
     }
     .glossary-chip-card {
@@ -1879,6 +2460,9 @@
       margin-bottom: 8px;
       color: var(--m1-text-primary);
     }
+    .callout-title svg {
+      flex-shrink: 0;
+    }
     .callout-info {
       border-color: color-mix(in srgb, var(--m1-cyan) 38%, var(--m1-border));
       border-left-color: var(--m1-cyan);
@@ -1889,7 +2473,7 @@
     .callout-warning {
       border-color: color-mix(in srgb, var(--m1-warning) 40%, var(--m1-border));
       border-left-color: var(--m1-warning);
-      background: var(--m1-warning-soft);
+      background: color-mix(in srgb, var(--m1-warning-soft) 60%, var(--m1-elevated));
     }
     .callout-warning .callout-title { color: var(--m1-warning); }
 
@@ -1914,6 +2498,32 @@
     .callout li { margin-bottom: 7px; }
     .callout p { margin: 8px 0 0 0; }
     .callout strong { color: var(--m1-text-primary); }
+    .callout .callout-warning-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .callout .callout-warning-list li {
+      position: relative;
+      margin-bottom: 0;
+      padding-left: 18px;
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+    .callout .callout-warning-list li::before {
+      content: '';
+      position: absolute;
+      left: 2px;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--m1-warning);
+    }
+    .callout .callout-warning-list strong { color: var(--m1-text-primary); }
 
     .sub-heading {
       margin: 0 0 14px 0;
@@ -1933,6 +2543,8 @@
       border-left: 3.5px solid var(--m1-cyan);
       background: color-mix(in srgb, var(--m1-cyan-soft) 18%, var(--m1-code-bg));
       overflow: hidden;
+      min-width: 0;
+      max-width: 100%;
       break-inside: avoid;
     }
     .code-head {
@@ -1961,6 +2573,8 @@
       margin: 0;
       padding: 14px 16px;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
       font-size: 0.86rem;
       line-height: 1.65;
       color: var(--m1-code-text);
@@ -2039,13 +2653,17 @@
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 0.86rem;
       color: var(--m1-text-primary);
+      overflow-wrap: break-word;
       word-break: break-word;
+      max-width: 100%;
     }
     .copy-chip-actions {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 8px;
       flex-shrink: 0;
+      max-width: 100%;
     }
 
     /* Link cards (cohesive section in mission modal + hover-reveal action labels) */
@@ -2095,16 +2713,22 @@
       font-size: 0.84rem;
       font-weight: 600;
       color: var(--m1-cyan);
-      word-break: break-all;
       margin-top: 6px;
-      display: inline-block;
+      display: block;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      white-space: nowrap;
+      scrollbar-width: thin;
     }
     .link-card .copy-chip-actions,
     .task-body .copy-chip .copy-chip-actions {
       display: inline-flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 6px;
       padding: 4px;
+      max-width: 100%;
       border-radius: 13px;
       border: 1px solid var(--m1-border);
       background: var(--m1-elevated);
@@ -2149,7 +2773,7 @@
     }
     @media (min-width: 640px) {
       .fields-grid.two-col {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
@@ -2206,8 +2830,8 @@
     .field-input:focus, .field-textarea:focus {
       border-color: var(--m1-green);
       background: var(--m1-card);
-      outline: none;
-      box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--m1-green-vivid) 22%, transparent);
+      outline: 2px solid transparent;
+      box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--m1-green) 28%, transparent);
     }
     .print-mirror {
       display: none;
@@ -2215,7 +2839,7 @@
       word-break: break-word;
       font-size: 0.88rem;
       padding: 10px 12px;
-      border: 1px solid #64748b;
+      border: 1px solid var(--m1-border-strong);
       border-radius: 8px;
       min-height: 32px;
     }
@@ -2237,7 +2861,7 @@
       margin-bottom: 16px;
     }
     .missions-subhead {
-      margin-top: 34px;
+      margin-top: 32px;
     }
 
     .tasks-grid {
@@ -2245,7 +2869,7 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
     }
-    @media (max-width: 900px) {
+    @media (max-width: 899px) {
       .tasks-grid {
         grid-template-columns: 1fr;
       }
@@ -2351,7 +2975,7 @@
       height: 42px;
       border-radius: 13px;
       background: var(--m1-gradient);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       font-size: 1rem;
       font-weight: 800;
       display: inline-flex;
@@ -2467,12 +3091,11 @@
       background: var(--m1-success-soft);
     }
     .task-done-lbl {
-      font-size: 0.64rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--m1-text-muted);
-      line-height: 1;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
     }
     .task-card.is-done .task-done-lbl {
       color: var(--m1-success);
@@ -2528,7 +3151,7 @@
     }
 
     .task-subprogress {
-      font-size: 0.75rem;
+      font-size: 0.8125rem;
       font-weight: 700;
       color: var(--m1-text-secondary);
       padding: 4px 10px;
@@ -2598,6 +3221,9 @@
       background: var(--m1-green);
       border-color: var(--m1-green);
       color: var(--m1-on-accent);
+    }
+    .task-open-btn:active {
+      transform: translateY(1px);
     }
 
     .task-body {
@@ -2669,7 +3295,9 @@
     /* Tables */
     .table-wrap {
       width: 100%;
+      max-width: 100%;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       margin: 16px 0;
       border-radius: 15px;
       border: 1px solid var(--m1-border);
@@ -2707,7 +3335,7 @@
       margin: 18px 0;
     }
     @media (min-width: 640px) {
-      .mcp-roles-grid { grid-template-columns: repeat(3, 1fr); }
+      .mcp-roles-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     .mcp-role-card {
       border-radius: 16px;
@@ -2723,7 +3351,7 @@
       height: 28px;
       border-radius: 9px;
       background: var(--m1-gradient-violet);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       font-size: 0.82rem;
       font-weight: 800;
       margin-bottom: 10px;
@@ -2747,7 +3375,9 @@
       border-radius: 16px;
       border: 1px solid var(--m1-border);
       background: var(--m1-code-bg);
+      max-width: 100%;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       break-inside: avoid;
     }
     .mcp-diagram-svg {
@@ -2848,28 +3478,56 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: center;
+      width: 100%;
       gap: 8px;
       margin-top: 4px;
     }
-    .compendium-teaser-chips .pill:nth-child(1) {
-      background: var(--m1-green-soft);
-      border-color: color-mix(in srgb, var(--m1-green) 36%, transparent);
-      color: var(--m1-green);
+    .compendium-teaser-chips .pill {
+      text-transform: none;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
-    .compendium-teaser-chips .pill:nth-child(2) {
-      background: var(--m1-cyan-soft);
-      border-color: color-mix(in srgb, var(--m1-cyan) 36%, transparent);
-      color: var(--m1-cyan);
+    @media (min-width: 900px) {
+      .compendium-teaser-chips {
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 6px;
+      }
+      .compendium-teaser-chips .pill {
+        font-size: 0.74rem;
+        padding: 3px 9px;
+        min-height: 28px;
+      }
     }
-    .compendium-teaser-chips .pill:nth-child(3) {
-      background: var(--m1-amber-soft);
-      border-color: color-mix(in srgb, var(--m1-amber) 36%, transparent);
-      color: var(--m1-amber);
+    @media (min-width: 900px) and (max-width: 1179px) {
+      .compendium-teaser {
+        gap: 18px;
+        padding: 22px 22px;
+      }
+      .compendium-open-btn {
+        padding: 0 18px;
+        font-size: 0.88rem;
+      }
+      .compendium-teaser-chips {
+        gap: 5px;
+      }
+      .compendium-teaser-chips .pill {
+        font-size: 0.68rem;
+        padding: 3px 6px;
+        letter-spacing: -0.015em;
+        min-height: 26px;
+      }
     }
-    .compendium-teaser-chips .pill:nth-child(4) {
-      background: var(--m1-magenta-soft);
-      border-color: color-mix(in srgb, var(--m1-magenta) 36%, transparent);
-      color: var(--m1-magenta);
+    @media (min-width: 1180px) {
+      .compendium-teaser-chips {
+        gap: 9px;
+      }
+      .compendium-teaser-chips .pill {
+        font-size: 0.8rem;
+        padding: 4px 12px;
+        min-height: 30px;
+      }
     }
     .compendium-teaser-action {
       flex-shrink: 0;
@@ -2891,11 +3549,21 @@
     /* Compendium Grid (inside modal) + Fade-in Reveal */
     .compendium-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 16px;
       align-items: stretch;
       width: 100%;
       min-width: 0;
+    }
+    @media (min-width: 640px) {
+      .compendium-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (min-width: 960px) {
+      .compendium-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
     }
 
     .compendium-card {
@@ -3040,7 +3708,7 @@
       margin: 18px 0 22px 0;
     }
     @media (min-width: 680px) {
-      .docs-steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .docs-steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .docs-step-card {
       border-radius: 16px;
@@ -3066,7 +3734,7 @@
       height: 28px;
       border-radius: 9px;
       background: var(--m1-gradient);
-      color: #ffffff;
+      color: var(--m1-on-gradient);
       font-size: 0.8rem;
       font-weight: 800;
       flex-shrink: 0;
@@ -3098,10 +3766,10 @@
       align-items: stretch;
     }
     @media (min-width: 640px) {
-      .curated-links-grid { grid-template-columns: repeat(2, 1fr); }
+      .curated-links-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (min-width: 960px) {
-      .curated-links-grid { grid-template-columns: repeat(3, 1fr); }
+      .curated-links-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     .curated-card {
       position: relative;
@@ -3166,6 +3834,10 @@
       border: 1px solid color-mix(in srgb, var(--m1-green) 36%, var(--m1-border));
       color: var(--m1-green);
     }
+    .curated-card-icon svg {
+      width: 18px;
+      height: 18px;
+    }
     .curated-card:nth-child(3n+2) .curated-card-icon {
       background: var(--m1-amber-soft);
       border-color: color-mix(in srgb, var(--m1-amber) 36%, var(--m1-border));
@@ -3228,6 +3900,9 @@
       background: var(--m1-green-soft);
       border-color: var(--m1-green);
     }
+    .curated-card-link:active {
+      transform: translateY(1px);
+    }
     .curated-card-link-url {
       overflow: hidden;
       text-overflow: ellipsis;
@@ -3235,6 +3910,7 @@
       min-width: 0;
     }
     .curated-card-link svg {
+      display: block;
       flex-shrink: 0;
       width: 14px;
       height: 14px;
@@ -3313,12 +3989,12 @@
       background: var(--m1-gradient-accent);
     }
     .ready-dot.is-lit {
-      color: #ffffff;
+      color: var(--m1-on-accent);
       border-color: transparent;
       transform: scale(1.1);
     }
     .ready-dot[data-dot="1"].is-lit {
-      background: var(--m1-green-vivid);
+      background: var(--m1-green);
       box-shadow: 0 0 12px color-mix(in srgb, var(--m1-green-vivid) 55%, transparent);
     }
     .ready-dot[data-dot="2"].is-lit {
@@ -3384,13 +4060,16 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      padding: max(16px, env(safe-area-inset-top, 16px)) max(16px, env(safe-area-inset-right, 16px)) max(16px, env(safe-area-inset-bottom, 16px)) max(16px, env(safe-area-inset-left, 16px));
     }
     #compendium-modal-backdrop {
       z-index: 210;
     }
     #prereq-modal-backdrop {
       z-index: 230;
+    }
+    #learn-modal-backdrop {
+      z-index: 235;
     }
     #contact-modal-backdrop {
       z-index: 240;
@@ -3405,21 +4084,23 @@
       width: 100%;
       max-width: 600px;
       max-height: min(88vh, 740px);
+      max-height: min(88dvh, 740px);
       overflow-y: auto;
       border-radius: 24px;
       border: 1px solid var(--m1-border);
       background: var(--m1-card);
-      box-shadow: 0 28px 68px -18px rgba(4, 22, 16, 0.55);
+      box-shadow: var(--m1-shadow-modal);
       padding: 24px;
       position: relative;
       animation: modalIn 190ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     @media (min-width: 640px) {
-      .modal-dialog { padding: 30px; }
+      .modal-dialog { padding: 28px; }
     }
     .task-modal-dialog {
       max-width: 900px;
       max-height: 90vh;
+      max-height: 90dvh;
       padding: 0;
       display: flex;
       flex-direction: column;
@@ -3428,6 +4109,7 @@
     .compendium-modal-dialog {
       max-width: 1120px;
       max-height: 90vh;
+      max-height: 90dvh;
       border-radius: 22px;
       padding: 0;
       display: flex;
@@ -3556,6 +4238,7 @@
       color: var(--m1-text-primary);
       line-height: 1.28;
       letter-spacing: -0.015em;
+      text-wrap: balance;
     }
     .modal-close {
       flex-shrink: 0;
@@ -3614,6 +4297,60 @@
       gap: 12px;
       padding-top: 16px;
       border-top: 1px solid var(--m1-border);
+    }
+
+    /* Learn Outcomes Modal */
+    .learn-modal-dialog {
+      max-width: 680px;
+    }
+    .learn-modal-body {
+      margin-bottom: 14px;
+    }
+    .learn-modal-intro {
+      margin: 0 0 12px 0;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--m1-text-secondary);
+    }
+    .learn-modal-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .learn-modal-list li {
+      position: relative;
+      padding: 8px 12px 8px 28px;
+      border-radius: 11px;
+      border: 1px solid var(--m1-border);
+      background: var(--m1-elevated);
+      font-size: 0.84rem;
+      line-height: 1.46;
+      color: var(--m1-text-secondary);
+      overflow-wrap: break-word;
+    }
+    .learn-modal-list li::before {
+      content: "";
+      position: absolute;
+      left: 11px;
+      top: 15px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--m1-green);
+    }
+    .learn-modal-list strong {
+      color: var(--m1-text-primary);
+    }
+    .learn-modal-list code {
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--m1-code-bg);
+      color: var(--m1-cyan);
+      overflow-wrap: break-word;
     }
 
     /* Prereq Details Modal */
@@ -3751,8 +4488,8 @@
     .contact-textarea:focus {
       border-color: var(--m1-green);
       background: var(--m1-card);
-      outline: none;
-      box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--m1-green-vivid) 22%, transparent);
+      outline: 2px solid transparent;
+      box-shadow: 0 0 0 3.5px color-mix(in srgb, var(--m1-green) 28%, transparent);
     }
     .contact-form-status {
       font-size: 0.84rem;
@@ -3880,6 +4617,24 @@
     .footer-contact-btn:active {
       transform: translateY(0);
     }
+    .visit-counter {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border: 1px solid var(--m1-border);
+      border-radius: 9999px;
+      background: var(--m1-green-soft);
+      color: var(--m1-text-secondary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.35;
+      white-space: nowrap;
+    }
+    .visit-counter-value {
+      color: var(--m1-green);
+      font-variant-numeric: tabular-nums;
+    }
     .footer-privacy {
       margin-top: 18px;
       padding-top: 16px;
@@ -3889,19 +4644,511 @@
       color: var(--m1-text-muted);
     }
 
-    /* Touch targets >= 44px on mobile / coarse pointers */
+    /* === ZABEZPIECZENIE ZAWIJANIA DŁUGICH SŁÓW I URL-I === */
+    .hero-card,
+    .z0-card,
+    .toolbar-wrap,
+    .surface-card,
+    .task-card,
+    .task-body,
+    .task-inline-body,
+    .callout,
+    .formula-box,
+    .formula-eq,
+    .optional-dev-box,
+    .cheatsheet-box,
+    .link-card,
+    .copy-chip,
+    .section-intro,
+    .steps-ol,
+    .bullets-ul,
+    .modal-explanation,
+    .modal-analogy,
+    .prereq-modal-body {
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: break-word;
+    }
+    .steps-ol a,
+    .bullets-ul a,
+    .callout a,
+    .prereq-modal-body a,
+    .m1-table td a {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    /* === DOLNY PASEK NAWIGACJI MOBILNEJ (< 820px) === */
+    .mobile-bottom-nav {
+      display: none;
+    }
+    @media (max-width: 819px) {
+      .mobile-bottom-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 55;
+        display: flex;
+        align-items: stretch;
+        justify-content: space-around;
+        gap: 2px;
+        background: var(--m1-header-bg);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid var(--m1-border);
+        padding: 4px max(4px, env(safe-area-inset-right, 0px)) calc(4px + env(safe-area-inset-bottom, 0px)) max(4px, env(safe-area-inset-left, 0px));
+      }
+      .mobile-bottom-nav .mobile-bottom-link {
+        flex: 1 1 auto;
+        min-width: 44px;
+        min-height: 48px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        padding: 4px 4px;
+        border-radius: 10px;
+        border: 1px solid transparent;
+        background: transparent;
+        color: var(--m1-text-secondary);
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+        line-height: 1.15;
+        text-align: center;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      @media (max-width: 429px) {
+        .mobile-bottom-nav .mobile-bottom-link {
+          font-size: 0.66rem;
+          padding: 4px 2px;
+        }
+      }
+      .mobile-bottom-nav .mobile-bottom-link svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+      }
+      .mobile-bottom-nav .mobile-bottom-link.active {
+        background: var(--m1-green-soft);
+        border-color: color-mix(in srgb, var(--m1-green) 42%, transparent);
+        color: var(--m1-green);
+      }
+      .site-footer {
+        padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+      }
+    }
+
+    /* === STREFY DOTYKU >= 44x44px I WIDOCZNOŚĆ AKCJI NA DOTYKU === */
     @media (max-width: 900px), (pointer: coarse) {
-      .btn-sm, .filter-btn, .copy-btn, .anchor-link, .task-open-btn, .contact-open-btn, .footer-contact-btn {
+      .btn-sm,
+      .toolbar-wrap .btn-sm,
+      .filter-btn,
+      .copy-btn,
+      .anchor-link,
+      .task-open-btn,
+      .kpi-card-link,
+      .contact-open-btn,
+      .footer-contact-btn,
+      .z0-glossary-link,
+      .curated-card-link,
+      .kpi-contact-link,
+      .footer-contact-link,
+      .prereq-modal-check-label,
+      .brand {
         min-height: 44px;
       }
+      .toolbar-wrap .btn-sm {
+        padding: 0 12px;
+        font-size: 0.875rem;
+      }
+      .ps-copy-btn {
+        min-width: 44px;
+        min-height: 44px;
+        height: auto;
+        padding: 0 10px;
+      }
       .social-icon-link {
-        width: 40px;
-        height: 40px;
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+      }
+      .modal-close {
+        min-width: 44px;
+        min-height: 44px;
+      }
+      button.tag-pill {
+        min-height: 44px;
+        min-width: 44px;
+        justify-content: center;
+        padding: 6px 12px;
       }
       .prereq-cb-label {
         min-width: 44px;
         min-height: 44px;
         margin: -6px 0 -6px -6px;
+      }
+      .prereq-cb,
+      .check-item input[type="checkbox"] {
+        width: 24px;
+        height: 24px;
+      }
+      .search-input {
+        min-height: 44px;
+        height: 44px;
+        padding-right: 92px;
+        font-size: 1rem;
+      }
+      .search-meta {
+        right: 2px;
+      }
+      .search-clear {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+      }
+      .field-input,
+      .field-textarea,
+      .contact-input,
+      .contact-textarea {
+        font-size: 1rem;
+      }
+      .link-card-url {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+      }
+      button.term {
+        min-height: 36px;
+        padding: 4px 11px 4px 7px;
+      }
+      .action-reveal-btn {
+        min-height: 44px;
+        min-width: 44px;
+        padding: 0 13px;
+        gap: 6px;
+      }
+      .action-reveal-btn > span {
+        max-width: 140px;
+        opacity: 1;
+        margin-left: 4px;
+      }
+    }
+
+    @media (hover: none) {
+      .action-reveal-btn {
+        min-height: 44px;
+        min-width: 44px;
+        padding: 0 13px;
+        gap: 6px;
+      }
+      .action-reveal-btn > span {
+        max-width: 140px;
+        opacity: 1;
+        margin-left: 4px;
+      }
+      /* Wyłączenie klejącego się podnoszenia i cieni hover na ekranach dotykowych */
+      .kpi-card:hover,
+      .prereq-card:hover,
+      .glossary-chip-card:hover,
+      .task-card:hover,
+      .compendium-card.is-visible:hover,
+      .curated-card:hover,
+      .docs-step-card:hover,
+      .link-card:hover,
+      .btn:hover,
+      .btn.btn-hero-start:hover,
+      .btn.btn-hero-secondary:hover,
+      .kpi-card-link:hover,
+      .social-icon-link:hover,
+      .footer-contact-btn:hover {
+        transform: none;
+      }
+      .curated-card:hover .curated-card-link svg {
+        transform: none;
+      }
+    }
+
+    /* === CZYTELNOŚĆ >= 16px I WYDAJNOŚĆ MOBILNA (< 820px) === */
+    @media (max-width: 819px) {
+      body {
+        background-attachment: scroll;
+      }
+      /* Usunięcie kosztownych cieni na dużych kartach mobilnych */
+      .hero-card,
+      .prestart-safety-card,
+      .z0-card,
+      .toolbar-wrap,
+      .surface-card,
+      .task-card,
+      .compendium-teaser,
+      .compendium-card,
+      .curated-card,
+      .kpi-card.kpi-card-contact {
+        box-shadow: none;
+      }
+      /* Podniesienie rozmiaru treści czytelnej do >= 16px (komfort 50+ i brak auto-zoom iOS) */
+      .hero-lead,
+      .section-intro,
+      .task-goal,
+      .steps-ol,
+      .bullets-ul,
+      .check-item-text,
+      .callout,
+      .callout-title,
+      .curated-card-desc,
+      .docs-step-body,
+      .link-card-desc,
+      .mcp-role-desc,
+      .compendium-teaser-desc,
+      .compendium-modal-desc,
+      .compendium-desc,
+      .compendium-meta,
+      .modal-explanation,
+      .modal-analogy,
+      .prereq-modal-body,
+      .contact-modal-lead,
+      .glossary-chip-name,
+      .prereq-name,
+      .formula-box,
+      .m1-table,
+      .kpi-hint,
+      .kpi-meta-line,
+      .kpi-card-desc,
+      .kpi-contact-desc,
+      .learn-modal-intro,
+      .learn-modal-list li,
+      .site-footer,
+      .footer-privacy,
+      .field-label,
+      .contact-label {
+        font-size: 1rem;
+      }
+      .task-meta-row,
+      .task-time,
+      .brand-sub,
+      .glossary-chip-cat,
+      .safety-pill,
+      .contact-form-note,
+      .copy-chip-label,
+      .code-label,
+      .ps-cmd-label,
+      .filter-btn,
+      .anchor-link,
+      .z0-glossary-link,
+      .task-open-btn,
+      .kpi-card-link,
+      .contact-open-btn,
+      .footer-contact-btn,
+      .curated-card-link,
+      .kpi-contact-link,
+      .footer-contact-link,
+      .section-counter,
+      .task-subprogress,
+      .tag-pill,
+      .compendium-cat {
+        font-size: 0.875rem;
+      }
+      .code-pre,
+      .ps-cmd-code,
+      .copy-chip-value,
+      .link-card-url,
+      .formula-eq {
+        font-size: 0.9rem;
+      }
+    }
+
+    /* === KOMPAKTOWY NAGŁÓWEK (<= 56px) I UKŁAD NA TELEFONACH (< 480px) === */
+    @media (max-width: 479px) {
+      .container {
+        padding: 0 12px;
+      }
+      .hero-card {
+        padding-left: 14px;
+        padding-right: 14px;
+      }
+      .header-inner {
+        min-height: 48px;
+        padding-top: 2px;
+        padding-bottom: 2px;
+        gap: 8px;
+      }
+      .brand {
+        gap: 8px;
+      }
+      .brand-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+      }
+      .brand-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
+      .brand-name {
+        font-size: 1rem;
+        line-height: 1.15;
+      }
+      .badge-mission {
+        font-size: 0.66rem;
+        padding: 1px 6px;
+        line-height: 1.25;
+      }
+      .brand-badges {
+        gap: 4px;
+        max-width: 100%;
+      }
+      .header-course-pill {
+        font-size: 0.66rem;
+        padding: 1px 5px;
+        line-height: 1.25;
+        letter-spacing: -0.025em;
+      }
+      .header-actions {
+        gap: 4px;
+      }
+      .header-actions .btn {
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 9px;
+        border-radius: 10px;
+      }
+      .hero-card,
+      .z0-section,
+      .page-section,
+      .missions-section,
+      .task-card {
+        scroll-margin-top: 64px;
+      }
+      main {
+        padding-top: 14px;
+        padding-bottom: 40px;
+      }
+      .hero-card,
+      .prestart-safety-card,
+      .z0-card,
+      .surface-card,
+      .compendium-teaser {
+        padding: 16px 14px;
+        border-radius: 18px;
+      }
+      .task-card,
+      .task-card.is-expanded {
+        padding: 15px 14px;
+        border-radius: 16px;
+      }
+      .optional-dev-box,
+      .cheatsheet-box,
+      .callout {
+        padding: 14px 13px;
+      }
+      .link-grid {
+        padding: 8px;
+      }
+      .link-card {
+        padding: 13px 12px;
+      }
+      .btn {
+        white-space: normal;
+        text-align: center;
+        line-height: 1.3;
+      }
+      .header-actions .btn {
+        white-space: nowrap;
+      }
+      .task-open-btn {
+        white-space: normal;
+        text-align: center;
+        padding: 6px 12px;
+      }
+      .modal-backdrop {
+        padding: max(8px, env(safe-area-inset-top, 8px)) max(8px, env(safe-area-inset-right, 8px)) max(8px, env(safe-area-inset-bottom, 8px)) max(8px, env(safe-area-inset-left, 8px));
+      }
+      .modal-dialog {
+        padding: 16px 14px;
+        border-radius: 18px;
+      }
+      .task-modal-header {
+        padding: 14px 14px 12px 14px;
+      }
+      .task-modal-body {
+        padding: 14px 14px 20px 14px;
+      }
+      .task-modal-footer {
+        padding: 12px 14px;
+      }
+      .task-modal-nav {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .task-modal-footer > .btn-primary {
+        width: 100%;
+      }
+    }
+    @media (max-width: 389px) {
+      .site-header .container {
+        padding: 0 8px;
+      }
+      .header-inner {
+        gap: 4px;
+      }
+      .brand {
+        gap: 6px;
+      }
+      .brand-icon {
+        width: 30px;
+        height: 30px;
+      }
+      .badge-mission {
+        padding: 1px 4px;
+        letter-spacing: 0.02em;
+      }
+      .brand-badges {
+        gap: 3px;
+      }
+      .header-course-pill {
+        font-size: 0.66rem;
+        padding: 1px 5px;
+        letter-spacing: -0.028em;
+      }
+      .header-actions {
+        gap: 3px;
+      }
+    }
+    @media (max-width: 374px) {
+      .header-course-pill {
+        display: none;
+      }
+    }
+    @media (max-width: 359px) {
+      .brand-name {
+        font-size: 0.98rem;
+      }
+    }
+
+    /* === POŚREDNI BREAKPOINT: DUŻE TELEFONY I MAŁE TABLETY (480px–767px) === */
+    @media (min-width: 480px) and (max-width: 767px) {
+      .glossary-grid {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+      }
+    }
+
+    /* === UJEDNOLICENIE HOVERA NA URZĄDZENIACH Z KURSOREM === */
+    @media (hover: hover) {
+      .btn:hover,
+      .filter-btn:hover,
+      .copy-btn:hover,
+      .ps-copy-btn:hover,
+      .anchor-link:hover,
+      .tag-pill:hover,
+      .task-open-btn:hover {
+        transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 120ms ease;
       }
     }
 
@@ -3945,6 +5192,7 @@
         font-size: 10.5pt;
       }
       .site-header,
+      .mobile-bottom-nav,
       .toolbar-wrap,
       .copy-btn,
       .header-actions,
@@ -3961,7 +5209,7 @@
       .footer-contact-btn {
         display: none !important;
       }
-      .hero-card, .surface-card, .task-card, .compendium-teaser, .compendium-card, .curated-card, .kpi-card.kpi-card-contact {
+      .hero-card, .prestart-safety-card, .surface-card, .task-card, .compendium-teaser, .compendium-card, .curated-card, .kpi-card.kpi-card-contact {
         box-shadow: none !important;
         border: 1px solid #94a3b8 !important;
         background: #ffffff !important;
@@ -3974,6 +5222,7 @@
       .safety-pill {
         white-space: normal !important;
       }
+      .prestart-safety-card::before,
       .hero-card::before,
       .hero-card::after,
       .kpi-card::before,
@@ -4025,7 +5274,7 @@
   <!-- 1. STICKY HEADER (~56px) -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#start" class="brand" aria-label="M1 AI STARTER — To pierwsza misja w M1 AI STARTER, powrót na górę strony">
+      <a href="#start" class="brand" aria-label="M1 AI STARTER MISJA #1 AI dla początkujących To pierwsza misja w M1 AI STARTER · przygotuj komputer (PC) — powrót na górę strony">
         <span class="brand-icon" aria-hidden="true">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
             <rect x="4" y="4" width="16" height="16" rx="2"></rect>
@@ -4036,15 +5285,18 @@
         <span class="brand-text">
           <span class="brand-top">
             <span class="brand-name">M1 AI STARTER</span>
-            <span class="badge-mission">MISJA #1</span>
+            <span class="brand-badges">
+              <span class="badge-mission">MISJA #1</span>
+              <span class="pill pill-cyan header-course-pill">AI dla początkujących</span>
+            </span>
           </span>
           <span class="brand-sub">To pierwsza misja w M1 AI STARTER · przygotuj komputer (PC)</span>
         </span>
       </a>
 
       <div class="header-actions">
-        <span id="save-indicator" class="save-pill" aria-hidden="true">Zapisano lokalnie</span>
-        <button type="button" id="btn-export-md" class="btn" aria-label="Kopiuj notatki w formacie Markdown">
+        <span id="save-indicator" class="save-pill" role="status" aria-live="polite">Zapisano lokalnie</span>
+        <button type="button" id="btn-export-md" class="btn" aria-label="Notatki (.md) — kopiuj notatki w formacie Markdown">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
             <polyline points="14 2 14 8 20 8"></polyline>
@@ -4053,7 +5305,7 @@
           </svg>
           <span class="header-btn-label" id="export-md-label">Notatki (.md)</span>
         </button>
-        <button type="button" id="btn-print" class="btn" aria-label="Wydrukuj lub zapisz jako PDF">
+        <button type="button" id="btn-print" class="btn" aria-label="Drukuj / PDF — wydrukuj stronę lub zapisz jako PDF">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
             <polyline points="6 9 6 2 18 2 18 9"></polyline>
             <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
@@ -4061,7 +5313,7 @@
           </svg>
           <span class="header-btn-label">Drukuj / PDF</span>
         </button>
-        <button type="button" id="btn-theme" class="btn" aria-pressed="true" aria-label="Przełącz motyw ciemny i jasny">
+        <button type="button" id="btn-theme" class="btn" aria-pressed="true">
           <span id="theme-icon" aria-hidden="true"></span>
           <span class="header-btn-label" id="theme-label">Motyw ciemny</span>
         </button>
@@ -4072,70 +5324,92 @@
     </div>
   </header>
 
-  <main id="main-content" class="container">
+  <main id="main-content" class="container" tabindex="-1">
     <!-- 2. COMPACT HERO (~150-190px) -->
     <section id="start" class="hero-card" aria-labelledby="hero-heading">
       <div class="hero-content">
         <div class="hero-head-row">
-          <h1 id="hero-heading" class="hero-title">Zanim zaczniemy: przygotuj komputer</h1>
-          <div class="hero-badges">
-            <span class="pill pill-cyan">AI dla początkujących</span>
-            <span class="pill pill-violet">14 grudnia 2026</span>
-            <span class="pill">Zapis lokalny w przeglądarce</span>
+          <h1 id="hero-heading" class="hero-title">Co na początek? Możesz stworzyć ze swojego komputera narzędzie AI!</h1>
+          <div class="hero-meta-row">
+            <div class="hero-badges-group hero-badges-group--left">
+              <div class="hero-cta-row">
+                <a class="btn btn-hero-start" href="#sekcja-0">Zacznij od Zadania 0 (20 min) →</a>
+                <a class="btn btn-hero-secondary" href="#czesc-a">Przejdź od razu do misji 1</a>
+              </div>
+            </div>
+            <div class="hero-badges-group hero-badges-group--right">
+              <span class="pill pill-violet">14 grudnia 2026</span>
+              <span class="pill" title="Postęp zapisuje się lokalnie w Twojej przeglądarce">Zapis lokalny</span>
+            </div>
           </div>
         </div>
 
         <div class="hero-lead">
           <p>
-            To <strong>pierwsza misja</strong> w <strong>M1 AI STARTER</strong> — programie szkoleniowym dla osób zainteresowanych rozwojem w dziedzinie sztucznej inteligencji. Witryna edukacyjna AI STARTER jest <strong>bezpłatna</strong>, bo wierzymy, że poszerzanie społecznej świadomości o technologii AI jest kluczowe dla przetrwania ludzkiej cywilizacji.
+            To <strong>pierwsza misja</strong> w <strong>M1 AI STARTER</strong> — witrynie dla osób zainteresowanych rozwojem w dziedzinie sztucznej inteligencji. Żeby wykonać poniższe zadania szkoleniowe — wystarczy Ci na początek <strong>zwykły komputer z systemem Windows</strong>.
           </p>
           <p>
-            Chcesz pogłębić wiedzę jeszcze bardziej? Oferujemy zdalne <strong>konsultacje indywidualne i lekcje na żywo</strong> dopasowane do Twoich możliwości, zainteresowań lub potrzeb zawodowych. Zapraszamy do kontaktu — porozmawiamy o Twoich celach albo wyzwaniach zawodowych związanych z AI i razem wybierzemy kierunek dalszego rozwoju Twojego potencjału.<br>
-            Nawet bez wcześniejszego doświadczenia z technologią komputerową możesz zacząć uczyć się od zera już dziś.
+            Chcesz pogłębić wiedzę jeszcze bardziej? Zapraszamy do kontaktu! Nawet bez wcześniejszego doświadczenia z technologią komputerową możesz zacząć uczyć się od zera już dziś.
           </p>
           <p class="hero-lead-plan">
-            Zacznij od <strong>Zadania 0</strong>, a potem przejdź <strong>Część A (misje 1–6, podstawowa, ok. 3,5–4 h)</strong>; <strong>Część B (7–10)</strong> jest opcjonalna dla chętnych.
+            Zacznij od <strong>Zadania 0</strong> — szybka kontrola PC przed instalacją narzędzi (~20 min).
             Kliknij <strong>?</strong> przy trudnym terminie — np.
-            <button type="button" class="term" data-term="wsl"><span class="term-q" aria-hidden="true">?</span>WSL</button>
+            <button type="button" class="term" data-term="wsl" aria-haspopup="dialog" aria-label="WSL — wyjaśnienie pojęcia"><span class="term-q" aria-hidden="true">?</span>WSL</button>
             lub
-            <button type="button" class="term" data-term="kontener"><span class="term-q" aria-hidden="true">?</span>kontener</button>
+            <button type="button" class="term" data-term="kontener" aria-haspopup="dialog" aria-label="kontener — wyjaśnienie pojęcia"><span class="term-q" aria-hidden="true">?</span>kontener</button>
             — aby zobaczyć proste wytłumaczenie.
           </p>
         </div>
 
-        <div class="kpi-grid" aria-label="Podsumowanie pierwszej misji i kontakt">
+        <div class="kpi-grid" role="region" aria-label="Podsumowanie pierwszej misji i kontakt">
           <div class="kpi-card">
             <div class="kpi-top-line">
-              <span class="kpi-label">Plan i czas części A</span>
+              <span class="kpi-label">Struktura kursu</span>
               <span class="kpi-value">
-                <span>10 misji</span>
+                <span>6 + 4 misji</span>
                 <span id="kpi-part-a-badge" class="pill pill-success" style="display:none; font-size:0.66rem;">Część A ✓</span>
               </span>
             </div>
-            <span class="kpi-hint" id="kpi-missions-sub">Część A: 0/6 podstawowych • Część B: 0/4 opcjonalnych</span>
-            <span class="kpi-meta-line">Czas części A: <strong>ok. 3,5–4 h</strong> — rozłóż na kilka dni</span>
+            <span class="kpi-hint" id="kpi-missions-sub">Ukończono 0 z 10 misji</span>
+            <div class="kpi-card-body">
+              <span class="kpi-meta-line"><strong>Na start:</strong> Zadanie 0 (<span id="kpi-prereq-val">0 / 8</span>) — szybka kontrola komputera (~20&nbsp;min).</span>
+              <span class="kpi-meta-line"><strong>Część A (misje 1–6):</strong> podstawa, ok. 3,5–4&nbsp;h.</span>
+              <span class="kpi-meta-line"><strong>Część B (misje 7–10):</strong> opcjonalna, dla chętnych.</span>
+            </div>
+            <div class="kpi-card-footer">
+              <a class="kpi-card-link" href="#czesc-a">Zobacz listę misji →</a>
+            </div>
           </div>
           <div class="kpi-card">
             <div class="kpi-top-line">
-              <span class="kpi-label">Zadanie 0 — wymagania</span>
-              <span class="kpi-value"><span id="kpi-prereq-val">0 / 8</span></span>
+              <span class="kpi-label">Czego się nauczysz</span>
+              <span class="kpi-value"><span>~4 h</span></span>
             </div>
-            <span class="kpi-hint">8 punktów sprzętowych i systemowych do sprawdzenia na start</span>
-            <span class="kpi-meta-line">Szybka kontrola PC przed instalacją narzędzi (~20 min)</span>
+            <span class="kpi-hint">Efekty po ukończeniu pierwszej misji</span>
+            <div class="kpi-card-body">
+              <p class="kpi-card-desc">Zainstalujesz <strong>Cherry Studio, Docker Desktop i LM Studio</strong>. Uruchomisz <strong>pierwszy model AI na własnym komputerze</strong>.</p>
+            </div>
+            <div class="kpi-card-footer">
+              <button type="button" id="btn-open-learn" class="kpi-card-link" aria-haspopup="dialog" aria-controls="learn-modal" aria-expanded="false">Zobacz, czego się nauczysz →</button>
+            </div>
           </div>
-          <div class="kpi-card kpi-card-contact" aria-label="Umów konsultację indywidualną">
+          <div class="kpi-card kpi-card-contact">
             <div class="kpi-contact-head">
               <span class="kpi-contact-title">Umów konsultację</span>
               <span class="kpi-contact-badge">1:1 • online</span>
             </div>
-            <div class="kpi-contact-links">
-              <a class="kpi-contact-link" href="#" data-mailto="1">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                <span>info&#64;selektronika.pl</span>
-              </a>
+            <span class="kpi-hint">Indywidualne lekcje i wsparcie na żywo</span>
+            <div class="kpi-card-body">
+              <p class="kpi-contact-desc">Oferujemy zdalne konsultacje indywidualne i lekcje na żywo dopasowane do Twoich możliwości, zainteresowań lub potrzeb zawodowych.</p>
+              <div class="kpi-contact-links">
+                <a class="kpi-contact-link" href="#" data-mailto="1">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>info&#64;selektronika.pl</span>
+                </a>
+              </div>
             </div>
             <div class="kpi-contact-actions">
-              <div class="social-icon-group" aria-label="Media społecznościowe">
+              <div class="social-icon-group" role="group" aria-label="Media społecznościowe">
                 <a class="social-icon-link" href="https://www.instagram.com/TFIHSDER" target="_blank" rel="noopener noreferrer" title="Instagram @TFIHSDER" aria-label="Instagram @TFIHSDER">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
                 </a>
@@ -4149,6 +5423,18 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- 2b. ZANIM ZACZNIESZ — BEZPIECZEŃSTWO I OCHRONA SPRZĘTU (PRZED ZADANIEM 0) -->
+    <section id="zanim-zaczniesz" class="prestart-safety-section" aria-labelledby="prestart-safety-heading">
+      <div class="prestart-safety-card" role="group" aria-label="Zanim zaczniesz: bezpieczeństwo i ochrona sprzętu">
+        <div class="prestart-safety-header">
+          <span class="prestart-safety-badge" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </span>
+          <h2 id="prestart-safety-heading" class="prestart-safety-heading">Zanim zaczniesz: bezpieczeństwo i ochrona sprzętu</h2>
+        </div>
 
         <div class="safety-inline-row" role="note" aria-label="Cztery złote zasady na dobry początek">
           <span class="safety-inline-label">
@@ -4160,11 +5446,22 @@
           <span class="safety-pill">Nie wklejaj kluczy w czaty, ankiety ani „testery”</span>
           <span class="safety-pill">Nie wysyłaj haseł ani danych prywatnych do chmury</span>
         </div>
+
+        <div class="callout callout-warning prestart-callout" role="note" aria-label="Ważne przed instalacją">
+          <div class="callout-title">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Ważne, zanim cokolwiek zainstalujesz
+          </div>
+          <ul class="callout-warning-list">
+            <li><strong>Nie instaluj niczego na komputerze służbowym.</strong> Programy do AI mogą wymagać uprawnień administratora i wprowadzać zmiany w systemie — na sprzęcie firmowym zrób to dopiero za zgodą działu IT.</li>
+            <li><strong>Zawsze wykonaj kopię zapasową</strong> plików i systemu przed instalacją narzędzi. Gdyby coś poszło nie tak, możesz wrócić do stanu sprzed zmian.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- 3. ZADANIE 0 — PRZYGOTUJ KOMPUTER (SIATKA 4x2 KLIKALNA → MODAL SZCZEGÓŁÓW) -->
-    <section id="sekcja-0" class="z0-section" aria-labelledby="sec0-heading">
+    <section id="sekcja-0" class="z0-section" tabindex="-1" aria-labelledby="sec0-heading">
       <div class="z0-card">
         <div class="z0-header">
           <div class="z0-title-wrap">
@@ -4201,7 +5498,7 @@
             <a href="#misja-6" class="anchor-link" data-section="misja-6">MCP</a>
             <a href="#czesc-b" class="anchor-link" data-section="czesc-b">Misje B</a>
             <a href="#slowniczek" class="anchor-link" data-section="slowniczek">Słowniczek</a>
-            <a href="#kompendium" id="nav-compendium-link" class="anchor-link" data-section="kompendium" aria-haspopup="dialog" aria-controls="compendium-modal">Kompendium Pojęć</a>
+            <a href="#kompendium" id="nav-compendium-link" class="anchor-link" data-section="kompendium" aria-haspopup="dialog" aria-controls="compendium-modal">Kompendium pojęć</a>
             <a href="#dokumentacje" class="anchor-link" data-section="dokumentacje">Dokumentacje</a>
             <a href="#linki" class="anchor-link" data-section="linki">Linki</a>
             <a href="#checklista" class="anchor-link" data-section="checklista">Checklista</a>
@@ -4224,11 +5521,11 @@
         </div>
 
         <div class="filters-scroll" role="group" aria-label="Filtry misji">
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Wszystkie (10)</button>
-          <button type="button" class="filter-btn" data-filter="required" aria-pressed="false">Podstawowe (A)</button>
-          <button type="button" class="filter-btn" data-filter="optional" aria-pressed="false">Opcjonalne (B)</button>
-          <button type="button" class="filter-btn" data-filter="pending" aria-pressed="false">Niezrobione</button>
-          <button type="button" class="filter-btn" data-filter="done" aria-pressed="false">Ukończone</button>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" aria-label="Filtr misji: Wszystkie (10)">Wszystkie (10)</button>
+          <button type="button" class="filter-btn" data-filter="required" aria-pressed="false" aria-label="Filtr misji: Podstawowe (A)">Podstawowe (A)</button>
+          <button type="button" class="filter-btn" data-filter="optional" aria-pressed="false" aria-label="Filtr misji: Opcjonalne (B)">Opcjonalne (B)</button>
+          <button type="button" class="filter-btn" data-filter="pending" aria-pressed="false" aria-label="Filtr misji: Niezrobione">Niezrobione</button>
+          <button type="button" class="filter-btn" data-filter="done" aria-pressed="false" aria-label="Filtr misji: Ukończone">Ukończone</button>
         </div>
 
         <div class="bulk-actions">
@@ -4253,7 +5550,7 @@
     </div>
 
     <!-- LISTA MISJI: CZĘŚĆ A (1-6) -->
-    <section id="czesc-a" class="missions-section" aria-labelledby="part-a-heading">
+    <section id="czesc-a" class="missions-section" tabindex="-1" aria-labelledby="part-a-heading">
       <div class="missions-section-head">
         <div class="section-title-group">
           <h2 id="part-a-heading" class="section-title">Lista misji — Część A: Podstawowe (1–6)</h2>
@@ -4265,7 +5562,7 @@
     </section>
 
     <!-- LISTA MISJI: CZĘŚĆ B (7-10) -->
-    <section id="czesc-b" class="missions-section missions-subhead" aria-labelledby="part-b-heading">
+    <section id="czesc-b" class="missions-section missions-subhead" tabindex="-1" aria-labelledby="part-b-heading">
       <div class="missions-section-head">
         <div class="section-title-group">
           <h2 id="part-b-heading" class="section-title">Część B — Misje opcjonalne (7–10)</h2>
@@ -4280,7 +5577,7 @@
     <section id="print-tasks-details" class="print-only-tasks" aria-hidden="true"></section>
 
     <!-- 5. SŁOWNICZEK -->
-    <section id="slowniczek" class="page-section" aria-labelledby="glossary-heading">
+    <section id="slowniczek" class="page-section" tabindex="-1" aria-labelledby="glossary-heading">
       <div class="section-head">
         <div class="section-title-group">
           <h2 id="glossary-heading" class="section-title">Słowniczek pojęć bez tajemnic</h2>
@@ -4294,43 +5591,46 @@
 
       <div class="surface-card">
         <div class="glossary-filters" role="group" aria-label="Filtruj słowniczek według kategorii">
-          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="all" aria-pressed="true">Wszystkie</button>
-          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="podstawy" aria-pressed="false">Podstawy</button>
-          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="narzedzia" aria-pressed="false">Narzędzia</button>
-          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="modele" aria-pressed="false">Modele i API</button>
+          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="all" aria-pressed="true" aria-label="Filtr słowniczka: Wszystkie">Wszystkie</button>
+          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="podstawy" aria-pressed="false" aria-label="Filtr słowniczka: Podstawy">Podstawy</button>
+          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="narzedzia" aria-pressed="false" aria-label="Filtr słowniczka: Narzędzia">Narzędzia</button>
+          <button type="button" class="filter-btn glossary-filter-btn" data-glossary-filter="modele" aria-pressed="false" aria-label="Filtr słowniczka: Modele i API">Modele i API</button>
         </div>
         <div id="glossary-grid" class="glossary-grid"></div>
       </div>
     </section>
 
     <!-- 8. KOMPENDIUM NARZĘDZI I POJĘĆ (KOMPAKTOWA RAMKA OTWIERAJĄCA MODAL) -->
-    <section id="kompendium" class="page-section" aria-labelledby="compendium-heading">
+    <section id="kompendium" class="page-section" tabindex="-1" aria-labelledby="compendium-heading">
       <div class="compendium-teaser">
         <div class="compendium-teaser-main">
           <div class="compendium-teaser-head">
-            <h2 id="compendium-heading" class="section-title">Kompendium Pojęć i narzędzi</h2>
+            <h2 id="compendium-heading" class="section-title">Kompendium pojęć i narzędzi</h2>
             <span class="pill pill-cyan">16 kart • 4 kategorie</span>
           </div>
           <p class="compendium-teaser-desc">
             Szybka ściąga z całego ekosystemu tej misji — wszystkie aplikacje, dostawcy modeli, narzędzia systemowe i kluczowe pojęcia w jednym oknie. Sprawdź od ręki, co do czego służy i jakie ma darmowe limity.
           </p>
-          <div class="compendium-teaser-chips" aria-label="Przykładowe elementy kompendium">
-            <span class="pill">Cherry Studio</span>
-            <span class="pill">Docker Desktop</span>
-            <span class="pill">OpenRouter</span>
-            <span class="pill">MCP</span>
+          <div class="compendium-teaser-chips" role="group" aria-label="Przykładowe elementy kompendium">
+            <span class="pill pill-success">Cherry Studio</span>
+            <span class="pill pill-cyan">Docker Desktop</span>
+            <span class="pill pill-amber">OpenRouter</span>
+            <span class="pill pill-violet">MCP</span>
+            <span class="pill pill-success">LM Studio</span>
+            <span class="pill pill-cyan">SearXNG</span>
+            <span class="pill pill-amber">ComfyUI</span>
           </div>
         </div>
         <div class="compendium-teaser-action">
           <button type="button" id="btn-open-compendium" class="btn btn-primary compendium-open-btn" aria-haspopup="dialog" aria-controls="compendium-modal">
-            Otwórz Kompendium Pojęć →
+            Otwórz kompendium pojęć →
           </button>
         </div>
       </div>
     </section>
 
     <!-- 9. JAK SAMODZIELNIE SZUKAĆ INFORMACJI W DOKUMENTACJACH -->
-    <section id="dokumentacje" class="page-section" aria-labelledby="docs-heading">
+    <section id="dokumentacje" class="page-section" tabindex="-1" aria-labelledby="docs-heading">
       <div class="section-head">
         <div class="section-title-group">
           <h2 id="docs-heading" class="section-title">Jak samodzielnie szukać informacji w dokumentacjach</h2>
@@ -4345,7 +5645,7 @@
     </section>
 
     <!-- 10. PRZYDATNE LINKI -->
-    <section id="linki" class="page-section" aria-labelledby="links-heading">
+    <section id="linki" class="page-section" tabindex="-1" aria-labelledby="links-heading">
       <div class="section-head">
         <div class="section-title-group">
           <h2 id="links-heading" class="section-title">Przydatne linki na start i na przyszłość</h2>
@@ -4360,7 +5660,7 @@
     </section>
 
     <!-- 11. FINAL CHECKLIST -->
-    <section id="checklista" class="page-section" aria-labelledby="ready-heading">
+    <section id="checklista" class="page-section" tabindex="-1" aria-labelledby="ready-heading">
       <div class="section-head">
         <div class="section-title-group">
           <h2 id="ready-heading" class="section-title">Czego nauczyłem/am się podczas tej sesji?</h2>
@@ -4395,12 +5695,12 @@
         <div>
           <strong>M1 AI STARTER</strong> • To pierwsza misja (PC) • Stan na 14 grudnia 2026
         </div>
-        <div class="footer-contact" aria-label="Dane kontaktowe">
+        <div class="footer-contact" role="group" aria-label="Dane kontaktowe">
           <a class="footer-contact-link" href="#" data-mailto="1">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             <span>info&#64;selektronika.pl</span>
           </a>
-          <div class="social-icon-group" aria-label="Media społecznościowe">
+          <div class="social-icon-group" role="group" aria-label="Media społecznościowe">
             <a class="social-icon-link" href="https://www.instagram.com/TFIHSDER" target="_blank" rel="noopener noreferrer" title="Instagram @TFIHSDER" aria-label="Instagram @TFIHSDER">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
             </a>
@@ -4411,17 +5711,46 @@
           <button type="button" id="btn-open-contact-footer" class="footer-contact-btn" aria-haspopup="dialog" aria-controls="contact-modal">
             Formularz kontaktowy
           </button>
+          <span id="visit-counter" class="visit-counter" title="Łączna liczba odwiedzin tej strony">
+            <span class="visit-counter-label">Odwiedzin:</span>
+            <span id="visit-counter-value" class="visit-counter-value">—</span>
+          </span>
         </div>
       </div>
       <div class="footer-privacy">
-        Prywatność i bezpieczeństwo: wszystkie zaznaczenia, postęp, filtry i Twoje notatki są zapisywane wyłącznie lokalnie w przeglądarce (<code>localStorage</code>) — nic nie jest wysyłane na żaden serwer. Nigdy nie wpisuj prawdziwych kluczy API w notatki na stronie; trzymaj je wyłącznie w menedżerze haseł.
+        Prywatność i bezpieczeństwo: wszystkie zaznaczenia, postęp, filtry i Twoje notatki są zapisywane wyłącznie lokalnie w przeglądarce (<code>localStorage</code>) — nic z tego nie jest wysyłane na serwer (wyjątek: anonimowy licznik odwiedzin, który zapisuje wyłącznie łączną liczbę wejść). Nigdy nie wpisuj prawdziwych kluczy API w notatki na stronie; trzymaj je wyłącznie w menedżerze haseł.
       </div>
     </div>
   </footer>
 
+  <!-- DOLNY PASEK NAWIGACJI MOBILNEJ (WIDOCZNY TYLKO < 820px) -->
+  <nav class="mobile-bottom-nav" aria-label="Szybka nawigacja po sekcjach kursu">
+    <a href="#sekcja-0" class="mobile-bottom-link anchor-link" data-section="sekcja-0" aria-label="Zad. 0 — Przygotuj komputer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      <span>Zad. 0</span>
+    </a>
+    <a href="#czesc-a" class="mobile-bottom-link anchor-link" data-section="czesc-a" aria-label="Misje — Lista misji kursu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      <span>Misje</span>
+    </a>
+    <a href="#slowniczek" class="mobile-bottom-link anchor-link" data-section="slowniczek" aria-label="Słowniczek — Słowniczek pojęć">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span>Słowniczek</span>
+    </a>
+    <a href="#kompendium" class="mobile-bottom-link anchor-link" data-section="kompendium" aria-label="Kompendium — Kompendium pojęć i narzędzi">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Kompendium</span>
+    </a>
+    <a href="#checklista" class="mobile-bottom-link anchor-link" data-section="checklista" aria-label="Checklista — Weryfikacja końcowa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <span>Checklista</span>
+    </a>
+  </nav>
+
   <!-- REUSABLE ACCESSIBLE MISSION DETAILS MODAL -->
   <div id="task-modal-backdrop" class="modal-backdrop" hidden>
-    <div id="task-modal" class="modal-dialog task-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="task-modal-title" aria-describedby="task-modal-body" tabindex="-1">
+    <div id="task-modal" class="modal-dialog task-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="task-modal-title" aria-describedby="task-modal-desc" tabindex="-1">
+      <p id="task-modal-desc" class="sr-only"></p>
       <div class="task-modal-header">
         <div class="task-modal-header-top">
           <div style="min-width:0; flex:1;">
@@ -4464,19 +5793,19 @@
               <span class="pill pill-cyan">Szybka ściąga z całego ekosystemu</span>
               <span id="compendium-counter" class="section-counter">16 z 16 kart</span>
             </div>
-            <h3 id="compendium-modal-title" class="modal-title">Kompendium Pojęć i narzędzi</h3>
+            <h3 id="compendium-modal-title" class="modal-title">Kompendium pojęć i narzędzi</h3>
             <p id="compendium-modal-desc" class="compendium-modal-desc">
               Wszystkie aplikacje, dostawcy modeli, narzędzia systemowe i kluczowe pojęcia z tej misji w jednym miejscu — co do czego służy i na jakich darmowych zasadach możesz z tego korzystać.
             </p>
           </div>
-          <button type="button" id="compendium-modal-close-x" class="modal-close" aria-label="Zamknij Kompendium Pojęć">✕</button>
+          <button type="button" id="compendium-modal-close-x" class="modal-close" aria-label="Zamknij kompendium pojęć">✕</button>
         </div>
         <div class="compendium-filters compendium-modal-filters" role="group" aria-label="Filtruj kompendium według kategorii">
-          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="all" aria-pressed="true">Wszystkie</button>
-          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="aplikacje" aria-pressed="false">Aplikacje</button>
-          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="providerzy" aria-pressed="false">Providerzy modeli</button>
-          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="narzedzia" aria-pressed="false">Narzędzia</button>
-          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="pojecia" aria-pressed="false">Pojęcia</button>
+          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="all" aria-pressed="true" aria-label="Filtr kompendium: Wszystkie">Wszystkie</button>
+          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="aplikacje" aria-pressed="false" aria-label="Filtr kompendium: Aplikacje">Aplikacje</button>
+          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="providerzy" aria-pressed="false" aria-label="Filtr kompendium: Providerzy modeli">Providerzy modeli</button>
+          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="narzedzia" aria-pressed="false" aria-label="Filtr kompendium: Narzędzia">Narzędzia</button>
+          <button type="button" class="filter-btn compendium-filter-btn" data-compendium-filter="pojecia" aria-pressed="false" aria-label="Filtr kompendium: Pojęcia">Pojęcia</button>
         </div>
       </div>
       <div id="compendium-modal-body" class="task-modal-body">
@@ -4506,6 +5835,38 @@
           <span id="prereq-modal-cb-text">Oznacz jako sprawdzone</span>
         </label>
         <button type="button" id="prereq-modal-close-btn" class="btn btn-sm btn-primary">Zamknij</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- REUSABLE ACCESSIBLE LEARN OUTCOMES MODAL -->
+  <div id="learn-modal-backdrop" class="modal-backdrop" hidden>
+    <div id="learn-modal" class="modal-dialog learn-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="learn-modal-title" aria-describedby="learn-modal-desc" tabindex="-1">
+      <div class="modal-header">
+        <div style="min-width:0; flex:1;">
+          <span class="pill pill-cyan">Po ukończeniu kursu</span>
+          <h3 id="learn-modal-title" class="modal-title">Czego się nauczysz</h3>
+        </div>
+        <button type="button" id="learn-modal-close-x" class="modal-close" aria-label="Zamknij okno czego się nauczysz">✕</button>
+      </div>
+      <div class="modal-body learn-modal-body">
+        <p id="learn-modal-desc" class="learn-modal-intro">
+          Po wykonaniu Zadania 0 i misji podstawowych (Część A) Twój komputer będzie gotowym stanowiskiem do nauki i pracy z modelami AI — lokalnie oraz przez darmowe klucze API.
+        </p>
+        <ul class="learn-modal-list">
+          <li>Masz gotowy, sprawdzony komputer: zainstalowane <strong>Cherry Studio, Docker Desktop i LM Studio</strong>, a <code>docker run hello-world</code> działa.</li>
+          <li>Podpiąłeś(aś) <strong>3 klucze API</strong> (OpenRouter, NVIDIA NIM, Google AI Studio) i znasz ich darmowe limity.</li>
+          <li><strong>Uruchamiasz model AI na własnym komputerze</strong> i prowadzisz z nim rozmowę — bez płacenia za każdą wiadomość.</li>
+          <li>Rozumiesz w prostych słowach, czym są: <strong>token, model lokalny, kontener, MCP</strong> — i kiedy który się przydaje.</li>
+          <li>Sam(a) znajdujesz odpowiedź w <strong>oficjalnej dokumentacji</strong> narzędzia, zanim zapytasz kogoś.</li>
+          <li>Wiesz, <strong>ile RAM i VRAM</strong> jest potrzebne do danego modelu — i nie kupujesz sprzętu na zapas.</li>
+          <li>Wiesz, jak <strong>bezpiecznie przechowywać klucze API</strong> i nie wysyłać ich ani prywatnych danych do chmury.</li>
+          <li>Masz <strong>gotowy do druku przegląd</strong> wszystkiego, co zainstalowałaś/zainstalowałeś i zanotowałaś/zanotowałeś.</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <span class="progress-sub">Postęp zapisuje się lokalnie w Twojej przeglądarce.</span>
+        <button type="button" id="learn-modal-close-btn" class="btn btn-sm btn-primary js-learn-close">Zamknij</button>
       </div>
     </div>
   </div>
@@ -5097,7 +6458,7 @@
           icon: 'cherry',
           name: 'Cherry Studio',
           category: 'aplikacje',
-          desc: 'Główna aplikacja czatu na PC (v2.x), która łączy w jednym oknie wiele modeli chmurowych, modele lokalne oraz serwery MCP.',
+          desc: 'Główna aplikacja czatu na PC (v2.x), która łączy w jednym oknie wiele modeli chmurowych, modele lokalne oraz serwery MCP. Po instalacji dostawców dodajesz w Settings → Model Services, a konfiguracja zapisuje się lokalnie w %APPDATA%\\CherryStudio.',
           role: 'Twój codzienny kokpit do rozmowy z AI (Misje 1, 3 i 6).',
           freeTier: '100% darmowa i open-source (płacisz tylko jeśli użyjesz płatnego API).',
           url: 'https://cherryai.com.cn',
@@ -5108,7 +6469,7 @@
           icon: 'docker',
           name: 'Docker Desktop',
           category: 'aplikacje',
-          desc: 'Aplikacja do uruchamiania gotowych kontenerów na Windowsie przez silnik WSL 2 bez zaśmiecania systemu.',
+          desc: 'Aplikacja do uruchamiania gotowych kontenerów na Windowsie przez silnik WSL 2 bez zaśmiecania systemu. Podczas instalacji wybierz backend WSL 2, a po pierwszym uruchomieniu sprawdź działanie poleceniem docker run hello-world.',
           role: 'Uruchamia prywatną wyszukiwarkę SearXNG i opcjonalnego Agenta Zero (Misje 1, 4, 8).',
           freeTier: 'Darmowy dla osób prywatnych, edukacji, open-source i małych firm (<250 osób i <10 mln USD).',
           url: 'https://www.docker.com/products/docker-desktop/',
@@ -5119,7 +6480,7 @@
           icon: 'lmstudio',
           name: 'LM Studio',
           category: 'aplikacje',
-          desc: 'Przyjazny program do wyszukiwania, pobierania i uruchamiania lokalnych modeli GGUF całkowicie offline.',
+          desc: 'Przyjazny program do wyszukiwania, pobierania i uruchamiania lokalnych modeli GGUF całkowicie offline. Wyszukiwarkę modeli otworzysz skrótem Ctrl+Shift+M — kolorowe plakietki (np. Full GPU Offload Possible) podpowiadają, czy model zmieści się w VRAM.',
           role: 'Testowanie prywatnych modeli bez internetu i sprawdzanie dopasowania do VRAM (Misje 1, 5).',
           freeTier: 'Darmowe do użytku osobistego i w pracy (bez abonamentu).',
           url: 'https://lmstudio.ai',
@@ -5130,7 +6491,7 @@
           icon: 'wsl',
           name: 'WSL 2',
           category: 'narzedzia',
-          desc: 'Oficjalny podsystem Microsoftu uruchamiający prawdziwe jądro Linuxa wewnątrz Windows 10/11.',
+          desc: 'Oficjalny podsystem Microsoftu uruchamiający prawdziwe jądro Linuxa wewnątrz Windows 10/11. Wymaga włączonej wirtualizacji w BIOS/UEFI; gdy Docker zgłosi niepełną instalację, uruchom poniższą komendę aktualizacji i zrestartuj komputer.',
           role: 'Fundament, na którym działa Docker Desktop (Sekcja 0 i Misja 1).',
           freeTier: 'Wbudowane i w 100% darmowe w systemie Windows.',
           psCommands: [
@@ -5144,11 +6505,11 @@
           icon: 'powershell',
           name: 'PowerShell',
           category: 'narzedzia',
-          desc: 'Wbudowany w Windows nowoczesny wiersz poleceń (CLI) do uruchamiania skryptów, sprawdzania sprzętu i sterowania Dockerem oraz WSL 2. Obsługuje tryby Execution Policy (Restricted, AllSigned, RemoteSigned, Unrestricted, Bypass) — zalecany to RemoteSigned dla CurrentUser.',
-          role: 'Wklejasz tu gotowe komendy (wsl --update, nvidia-smi, docker run) i konfigurujesz Execution Policy (Sekcja 0, Misje 1, 4, 8).',
-          freeTier: 'Wbudowany i darmowy w każdym systemie Windows (w razie potrzeby: Settings → Apps → Optional features → Windows PowerShell).',
+          desc: 'Wbudowany w Windows wiersz poleceń, w którym wklejasz gotowe komendy kursu. Otworzysz go skrótem Win + X → Terminal (PowerShell) lub Windows PowerShell. W razie błędu blokady skryptów ustaw Execution Policy na RemoteSigned dla CurrentUser (komenda poniżej).',
+          role: 'Uruchamianie poleceń kursu dla WSL 2, GPU i Dockera (Sekcja 0, Misje 1, 4, 8).',
+          freeTier: 'Wbudowany i darmowy w każdym systemie Windows.',
           psCommands: [
-            { label: 'Zalecana polityka skryptów dla bieżącego użytkownika', code: 'Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser' }
+            { label: 'Polityka skryptów dla CurrentUser', code: 'Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser' }
           ],
           url: 'https://learn.microsoft.com/en-us/powershell/',
           linkText: 'learn.microsoft.com/powershell'
@@ -5158,7 +6519,7 @@
           icon: 'openrouter',
           name: 'OpenRouter',
           category: 'providerzy',
-          desc: 'Jeden klucz API dający dostęp do setek modeli chmurowych od różnych producentów, w tym wariantów :free.',
+          desc: 'Jeden klucz API dający dostęp do setek modeli chmurowych od różnych producentów, w tym wariantów :free. Klucz wygenerujesz po zalogowaniu w Settings → Keys, a przy wyborze modeli w Cherry Studio szukaj końcówki :free (cena $0).',
           role: 'Pierwszy darmowy dostawca modeli podłączany do Cherry Studio (Misje 2 i 3).',
           freeTier: 'Modele :free — 20 zapytań/min, 50/dobę (po jednorazowym $10 → 1000/dobę).',
           url: 'https://openrouter.ai',
@@ -5169,7 +6530,7 @@
           icon: 'nvidia',
           name: 'NVIDIA NIM',
           category: 'providerzy',
-          desc: 'Szybka platforma chmurowa NVIDII z API zgodnym z OpenAI (endpoint integrate.api.nvidia.com/v1).',
+          desc: 'Szybka platforma chmurowa NVIDII z API zgodnym z OpenAI (endpoint integrate.api.nvidia.com/v1). Klucz utworzysz po wybraniu dowolnego modelu przyciskiem „Generate API key”, a w Cherry Studio dodasz go jako dostawcę OpenAI-compatible.',
           role: 'Drugi dostawca chmurowy i ćwiczenie dodawania własnego endpointu (Misje 2 i 3).',
           freeTier: 'Ok. 40 zapytań/min bez dziennego limitu tokenów (wymagana weryfikacja SMS).',
           url: 'https://build.nvidia.com',
@@ -5180,7 +6541,7 @@
           icon: 'googleai',
           name: 'Google AI Studio',
           category: 'providerzy',
-          desc: 'Oficjalna konsola Google do testowania rodziny modeli Gemini i tworzenia kluczy API na koncie Google.',
+          desc: 'Oficjalna konsola Google do testowania rodziny modeli Gemini i tworzenia kluczy API na koncie Google. Klucz wygenerujesz przyciskiem „Get API key”, a aktualne limity swojego projektu sprawdzisz w zakładce Rate limits.',
           role: 'Trzeci darmowy dostawca modeli chmurowych w Cherry Studio (Misje 2 i 3).',
           freeTier: 'Darmowy tier bez karty kredytowej; limity RPM/RPD per projekt w zakładce Rate limits.',
           url: 'https://aistudio.google.com',
@@ -5191,7 +6552,7 @@
           icon: 'searxng',
           name: 'SearXNG',
           category: 'narzedzia',
-          desc: 'Własna, prywatna metawyszukiwarka open-source działająca lokalnie w Dockerze bez śledzenia i reklam.',
+          desc: 'Własna, prywatna metawyszukiwarka open-source działająca lokalnie w Dockerze bez śledzenia i reklam. Po uruchomieniu otworzysz ją w przeglądarce pod http://localhost:8080, a dodatkowe silniki (np. Bing) włączysz w Settings → Engines.',
           role: 'Twój pierwszy użyteczny kontener i jedyne źródło researchu w Misji 5 (Misje 4 i 5).',
           freeTier: '100% darmowe oprogramowanie open-source działające na Twoim PC.',
           url: 'https://docs.searxng.org',
@@ -5202,7 +6563,7 @@
           icon: 'mcp',
           name: 'MCP (Model Context Protocol)',
           category: 'pojecia',
-          desc: 'Otwarty standard „USB-C dla AI” łączący aplikację (Host + Klient MCP) z serwerami narzędzi i danych.',
+          desc: 'Otwarty standard „USB-C dla AI” łączący aplikację (Host + Klient MCP) z serwerami narzędzi i danych. Dzięki podziałowi na trzy role (Host, Klient MCP, Serwer MCP) model może bezpiecznie korzystać np. z plików, bazy danych czy przeglądarki.',
           role: 'Kluczowa lektura teoretyczna przygotowująca do pracy z agentami (Misja 6).',
           freeTier: 'Otwarty, bezpłatny standard wspierany przez Cherry Studio, Cursor i wiele innych.',
           url: 'https://modelcontextprotocol.io',
@@ -5213,7 +6574,7 @@
           icon: 'cursor',
           name: 'Cursor (Grok Build)',
           category: 'aplikacje',
-          desc: 'Edytor kodu (fork VS Code, od 30.11.2026 pod marką Grok Build) z wbudowanym agentem AI, trybem Plan i MCP.',
+          desc: 'Edytor kodu (fork VS Code, od 30.11.2026 pod marką Grok Build) z wbudowanym agentem AI, trybem Plan i MCP. Przydaje się, gdy pracujesz z plikami kodu i chcesz testować podpowiedzi oraz planowanie zmian krok po kroku.',
           role: 'Opcjonalny podgląd dla osób zainteresowanych kodowaniem (Misja 1 opcjonalnie i Misja 7).',
           freeTier: 'Free $0: limitowane Agent, Chat i Tab z modelami własnymi (bez karty, bez subskrypcji).',
           url: 'https://cursor.com',
@@ -5224,7 +6585,7 @@
           icon: 'agentzero',
           name: 'Agent Zero',
           category: 'aplikacje',
-          desc: 'Autonomiczny agent AI w kontenerze Docker, który planuje kroki i wykonuje zadania w izolowanej piaskownicy.',
+          desc: 'Autonomiczny agent AI w kontenerze Docker, który planuje kroki i wykonuje zadania w izolowanej piaskownicy. Najprościej uruchomić go przez A0 Launcher lub komendą Dockera na porcie 5080, a potem w ustawieniach wskazać klucz API albo LM Studio.',
           role: 'Opcjonalne pierwsze spotkanie z agentem w kontenerze pod localhost:5080 (Misja 8).',
           freeTier: 'Darmowy projekt open-source (używasz własnego darmowego klucza API lub LM Studio).',
           url: 'https://github.com/agent0ai/agent-zero',
@@ -5235,7 +6596,7 @@
           icon: 'openbot',
           name: 'OpenBot',
           category: 'aplikacje',
-          desc: 'Pulpit do równoczesnej pracy z wieloma agentami AI (Codex, Claude Code, Grok CLI, Cursor CLI, Gemini, Hermes).',
+          desc: 'Pulpit do równoczesnej pracy z wieloma agentami AI (Codex, Claude Code, Grok CLI, Cursor CLI, Gemini, Hermes). Każdy agent może mieć osobną rolę, własny folder roboczy i oddzielny wątek rozmowy przez protokół ACP.',
           role: 'Opcjonalne porównanie stylu wieloagentowego z Cherry Studio (Misja 9).',
           freeTier: 'Wersja CopilotKit na licencji MIT — darmowa do użytku osobistego.',
           url: 'https://openbot.run',
@@ -5246,7 +6607,7 @@
           icon: 'comfyui',
           name: 'ComfyUI (Comfy Desktop)',
           category: 'aplikacje',
-          desc: 'Wizualny edytor przepływów (workflow) do lokalnego generowania grafiki AI (SDXL, SD 3.5, FLUX) z gotowych szablonów.',
+          desc: 'Wizualny edytor przepływów (workflow) do lokalnego generowania grafiki AI (SDXL, SD 3.5, FLUX) z gotowych szablonów. Po instalacji gotowe szablony tekst→obraz znajdziesz w Templates → Browse Workflow Templates; przygotuj 50–100 GB wolnego miejsca na dysku.',
           role: 'Opcjonalne generowanie pierwszego obrazu lokalnie na własnym GPU (Misja 10).',
           freeTier: '100% darmowe oprogramowanie open-source (wymaga min. 6–8 GB VRAM).',
           url: 'https://www.comfy.org/download',
@@ -5257,7 +6618,7 @@
           icon: 'pwmgr',
           name: 'Menedżer haseł',
           category: 'narzedzia',
-          desc: 'Zaszyfrowany sejf (np. Bitwarden lub KeePassXC) chroniący hasła i klucze API jednym hasłem głównym.',
+          desc: 'Zaszyfrowany sejf (np. Bitwarden lub KeePassXC) chroniący hasła i klucze API jednym hasłem głównym. Zapisuj w nim każdy klucz API od razu po utworzeniu — nigdy nie wklejaj kluczy w notatniki, czaty ani ankiety.',
           role: 'Bezpieczne miejsce przechowywania kluczy z OpenRouter, NVIDIA i Google (Sekcja 0, Misja 2).',
           freeTier: 'Bitwarden (plan osobisty) i KeePassXC są w pełni darmowe.',
           url: 'https://bitwarden.com',
@@ -5268,7 +6629,7 @@
           icon: 'containerimg',
           name: 'Kontener vs obraz',
           category: 'pojecia',
-          desc: 'Obraz to niezmienny szablon aplikacji pobrany z rejestru; kontener to uruchomiona, żywa kopia tego szablonu.',
+          desc: 'Obraz to niezmienny szablon aplikacji pobrany z rejestru; kontener to uruchomiona, żywa kopia tego szablonu. Z jednego obrazu możesz uruchomić wiele niezależnych kontenerów i bezpiecznie je zatrzymywać lub usuwać (docker stop / docker rm) bez utraty szablonu.',
           role: 'Rozumienie różnicy pozwala pewnie zarządzać SearXNG i Agentem Zero (Misje 4 i 8).',
           freeTier: 'Fundamentalna koncepcja Dockera — raz zrozumiana, zostaje z Tobą na zawsze.',
           glossaryId: 'kontener'
@@ -5371,6 +6732,20 @@
           badge: 'Standard narzędzi',
           desc: 'Oficjalna strona i dokumentacja standardu „USB-C dla AI”, który poznajesz w Misji 6.',
           url: 'https://modelcontextprotocol.io'
+        },
+        {
+          icon: 'key',
+          name: 'OpenRouter',
+          badge: 'Bramka API modeli',
+          desc: 'Jeden bezpłatny klucz API dający dostęp do setek modeli chmurowych różnych producentów, w tym darmowych wariantów :free do nauki i testów.',
+          url: 'https://openrouter.ai'
+        },
+        {
+          icon: 'cpu',
+          name: 'LM Studio',
+          badge: 'Modele lokalne',
+          desc: 'Przyjazny program na komputer PC do pobierania i uruchamiania prywatnych modeli AI w formacie GGUF całkowicie offline, bez opłat i abonamentu.',
+          url: 'https://lmstudio.ai'
         }
       ];
 
@@ -5384,7 +6759,22 @@
         prereqs: [
           {
             id: 'os',
-            text: '**System operacyjny:** Windows 10 64-bit (wersja 22H2 lub nowsza) albo Windows 11 (wersja 23H2 lub nowsza). Edycje Home, Pro i Education — wszystkie świetnie nadają się do uruchamiania {{data-term="kontener"|kontener}} Linux.'
+            text: '**System operacyjny:** Windows 10 64-bit (wersja 22H2 lub nowsza) albo Windows 11 (wersja 23H2 lub nowsza). Edycje Home, Pro i Education — wszystkie świetnie nadają się do uruchamiania {{data-term="kontener"|kontener}} Linux.',
+            sections: [
+              {
+                title: 'Jak sprawdzić swoją wersję Windows',
+                paragraphs: [
+                  'Nie musisz zgadywać — sprawdź to w dwóch kliknięciach:'
+                ],
+                bullets: [
+                  '**Naciśnij `Win + I`** (klawisz Windows + litera I) — otworzy się panel **Ustawienia**.',
+                  'Wejdź w **System → Informacje o systemie** (na dole listy po lewej).',
+                  'W wierszu **„Wersja systemu Windows”** znajdziesz numer swojej wersji (np. 22H2, 23H2).',
+                  'W wierszu **„Typ systemu”** sprawdź, czy jest **„64-bitowy system operacyjny”**.',
+                  'Jeśli masz starszą wersję niż 22H2 — kliknij **„Sprawdź aktualizacje”** i zaktualizuj system.'
+                ]
+              }
+            ]
           },
           {
             id: 'ram',
@@ -6055,7 +7445,7 @@
         btn.className = 'term';
         btn.setAttribute(TERM_ATTR, termId);
         var entry = GLOSSARY[termId];
-        btn.setAttribute('aria-label', 'Wyjaśnienie pojęcia: ' + (entry ? entry.term : cleanLabel));
+        btn.setAttribute('aria-label', cleanLabel + ' — wyjaśnienie pojęcia');
         var q = document.createElement('span');
         q.className = 'term-q';
         q.setAttribute('aria-hidden', 'true');
@@ -6269,7 +7659,7 @@
       function closeGlossaryModal() {
         if (!isModalOpen()) return;
         modalBackdrop.setAttribute('hidden', '');
-        if (!isTaskModalOpen() && !isCompendiumModalOpen() && !isContactModalOpen() && !isPrereqModalOpen()) {
+        if (!isTaskModalOpen() && !isCompendiumModalOpen() && !isContactModalOpen() && !isPrereqModalOpen() && !isLearnModalOpen()) {
           document.body.classList.remove('modal-open');
         }
         if (lastModalInvoker && typeof lastModalInvoker.focus === 'function') {
@@ -6366,14 +7756,14 @@
         compendiumModalBackdrop.removeAttribute('hidden');
         document.body.classList.add('modal-open');
         compendiumModalCloseX.focus();
-        announce('Otwarto Kompendium Pojęć i narzędzi.');
+        announce('Otwarto kompendium pojęć i narzędzi.');
       }
 
       function closeCompendiumModal() {
         if (!isCompendiumModalOpen()) return;
         hideTermTooltip();
         compendiumModalBackdrop.setAttribute('hidden', '');
-        if (!isModalOpen() && !isTaskModalOpen() && !isContactModalOpen() && !isPrereqModalOpen()) {
+        if (!isModalOpen() && !isTaskModalOpen() && !isContactModalOpen() && !isPrereqModalOpen() && !isLearnModalOpen()) {
           document.body.classList.remove('modal-open');
         }
         if (lastCompendiumModalInvoker && typeof lastCompendiumModalInvoker.focus === 'function') {
@@ -6383,7 +7773,7 @@
           if (fallbackCompBtn) fallbackCompBtn.focus();
         }
         lastCompendiumModalInvoker = null;
-        announce('Zamknięto Kompendium Pojęć.');
+        announce('Zamknięto kompendium pojęć.');
       }
 
       compendiumModalCloseX.addEventListener('click', closeCompendiumModal);
@@ -6465,7 +7855,7 @@
       function closeContactModal() {
         if (!isContactModalOpen()) return;
         contactModalBackdrop.setAttribute('hidden', '');
-        if (!isModalOpen() && !isTaskModalOpen() && !isCompendiumModalOpen() && !isPrereqModalOpen()) {
+        if (!isModalOpen() && !isTaskModalOpen() && !isCompendiumModalOpen() && !isPrereqModalOpen() && !isLearnModalOpen()) {
           document.body.classList.remove('modal-open');
         }
         if (lastContactModalInvoker && typeof lastContactModalInvoker.focus === 'function') {
@@ -6617,6 +8007,7 @@
           lastPrereqModalInvoker = invoker || document.activeElement;
         }
         activePrereqModalId = prereqId;
+        if (invoker && invoker.setAttribute) invoker.setAttribute('aria-expanded', 'true');
         setRich(prereqModalTitleEl, meta.title);
 
         prereqModalBodyEl.textContent = '';
@@ -6707,10 +8098,13 @@
         if (!isPrereqModalOpen()) return;
         hideTermTooltip();
         prereqModalBackdrop.setAttribute('hidden', '');
-        if (!isModalOpen() && !isTaskModalOpen() && !isCompendiumModalOpen() && !isContactModalOpen()) {
+        if (!isModalOpen() && !isTaskModalOpen() && !isCompendiumModalOpen() && !isContactModalOpen() && !isLearnModalOpen()) {
           document.body.classList.remove('modal-open');
         }
         activePrereqModalId = null;
+        if (lastPrereqModalInvoker && lastPrereqModalInvoker.setAttribute) {
+          lastPrereqModalInvoker.setAttribute('aria-expanded', 'false');
+        }
         if (lastPrereqModalInvoker && typeof lastPrereqModalInvoker.focus === 'function') {
           lastPrereqModalInvoker.focus();
         }
@@ -6760,8 +8154,96 @@
         });
       }
 
+      /* ===== MODAL "CZEGO SIĘ NAUCZYSZ" (FOCUS TRAP, ESC, BACKDROP, FOCUS RESTORE) ===== */
+      var learnModalBackdrop = document.getElementById('learn-modal-backdrop');
+      var learnModalDialog = document.getElementById('learn-modal');
+      var learnModalCloseX = document.getElementById('learn-modal-close-x');
+      var learnModalCloseBtns = learnModalBackdrop ? learnModalBackdrop.querySelectorAll('.js-learn-close') : [];
+      var lastLearnModalInvoker = null;
+
+      function isLearnModalOpen() {
+        return Boolean(learnModalBackdrop && !learnModalBackdrop.hasAttribute('hidden'));
+      }
+
+      function openLearnModal(invoker) {
+        if (!learnModalBackdrop || !learnModalDialog) return;
+        hideTermTooltip();
+        if (!isLearnModalOpen()) {
+          lastLearnModalInvoker = invoker || document.activeElement;
+        }
+        if (lastLearnModalInvoker && lastLearnModalInvoker.setAttribute) {
+          lastLearnModalInvoker.setAttribute('aria-expanded', 'true');
+        }
+        learnModalBackdrop.removeAttribute('hidden');
+        document.body.classList.add('modal-open');
+        if (learnModalCloseX) {
+          learnModalCloseX.focus();
+        } else {
+          learnModalDialog.focus();
+        }
+        announce('Otwarto okno: Czego się nauczysz.');
+      }
+
+      function closeLearnModal() {
+        if (!isLearnModalOpen()) return;
+        learnModalBackdrop.setAttribute('hidden', '');
+        if (!isModalOpen() && !isTaskModalOpen() && !isCompendiumModalOpen() && !isContactModalOpen() && !isPrereqModalOpen()) {
+          document.body.classList.remove('modal-open');
+        }
+        var openLearnTrigger = document.getElementById('btn-open-learn');
+        if (lastLearnModalInvoker && lastLearnModalInvoker.setAttribute) {
+          lastLearnModalInvoker.setAttribute('aria-expanded', 'false');
+        }
+        if (openLearnTrigger) {
+          openLearnTrigger.setAttribute('aria-expanded', 'false');
+        }
+        if (lastLearnModalInvoker && typeof lastLearnModalInvoker.focus === 'function') {
+          lastLearnModalInvoker.focus();
+        } else if (openLearnTrigger) {
+          openLearnTrigger.focus();
+        }
+        lastLearnModalInvoker = null;
+        announce('Zamknięto okno: Czego się nauczysz.');
+      }
+
+      if (learnModalCloseX) {
+        learnModalCloseX.addEventListener('click', closeLearnModal);
+      }
+      for (var lc = 0; lc < learnModalCloseBtns.length; lc++) {
+        learnModalCloseBtns[lc].addEventListener('click', closeLearnModal);
+      }
+      if (learnModalBackdrop) {
+        learnModalBackdrop.addEventListener('click', function (e) {
+          if (e.target === learnModalBackdrop) closeLearnModal();
+        });
+      }
+      if (learnModalDialog) {
+        learnModalDialog.addEventListener('keydown', function (e) {
+          if (e.key === 'Tab') {
+            var focusables = getFocusableIn(learnModalDialog);
+            if (!focusables.length) {
+              e.preventDefault();
+              return;
+            }
+            var first = focusables[0];
+            var last = focusables[focusables.length - 1];
+            if (e.shiftKey) {
+              if (document.activeElement === first || document.activeElement === learnModalDialog) {
+                e.preventDefault();
+                last.focus();
+              }
+            } else {
+              if (document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+              }
+            }
+          }
+        });
+      }
+
       function isAnyModalOpen() {
-        return isModalOpen() || isTaskModalOpen() || isCompendiumModalOpen() || isContactModalOpen() || isPrereqModalOpen();
+        return isModalOpen() || isTaskModalOpen() || isCompendiumModalOpen() || isContactModalOpen() || isPrereqModalOpen() || isLearnModalOpen();
       }
 
       function getTaskById(taskId) {
@@ -6781,7 +8263,7 @@
           var cb = card.querySelector('.task-done-cb');
           if (cb && cb.checked !== Boolean(isDone)) cb.checked = Boolean(isDone);
           var lbl = card.querySelector('.task-done-lbl');
-          if (lbl) lbl.textContent = isDone ? 'OK ✓' : 'Zrobione';
+          if (lbl) lbl.textContent = isDone ? 'OK ✓' : 'Oznacz';
         }
         if (activeTaskModalId === idStr) {
           taskModalDoneCb.checked = Boolean(isDone);
@@ -6834,6 +8316,13 @@
         taskModalTimeEl.innerHTML = ICONS.clock + '<span>' + escapeHtml(task.time) + '</span>';
         setRich(taskModalTitleEl, task.title);
 
+        /* Krotki opis modala dla czytnikow ekranu (zamiast calej tresci misji) */
+        var descEl = document.getElementById('task-modal-desc');
+        if (descEl) {
+          var goalTxt = stripRichTerms(task.goal || task.title || '').slice(0, 200);
+          descEl.textContent = 'Cel misji ' + idStr + ': ' + goalTxt;
+        }
+
         taskModalTagsEl.textContent = '';
         for (var t = 0; t < task.tags.length; t++) {
           var tagChip = el('span', 'pill');
@@ -6872,7 +8361,7 @@
         if (!isTaskModalOpen()) return;
         hideTermTooltip();
         taskModalBackdrop.setAttribute('hidden', '');
-        if (!isModalOpen() && !isCompendiumModalOpen() && !isContactModalOpen() && !isPrereqModalOpen()) {
+        if (!isModalOpen() && !isCompendiumModalOpen() && !isContactModalOpen() && !isPrereqModalOpen() && !isLearnModalOpen()) {
           document.body.classList.remove('modal-open');
         }
         var closedId = activeTaskModalId;
@@ -7143,7 +8632,7 @@
         var btn = el('button', btnClass, {
           type: 'button',
           'data-copy': textToCopy,
-          'aria-label': ariaLabel || 'Skopiuj do schowka',
+          'aria-label': defaultLabel + (ariaLabel ? ' — ' + ariaLabel : ' — kopiuj do schowka'),
           title: ariaLabel || defaultLabel
         });
         btn.innerHTML = isIconOnly ? ICONS.copy : (ICONS.copy + '<span>' + escapeHtml(defaultLabel) + '</span>');
@@ -7301,7 +8790,7 @@
               target: '_blank',
               rel: 'noopener noreferrer',
               title: secLabelText + ': ' + it.secondaryUrl,
-              'aria-label': 'Otwórz ' + secLabelText + ' (' + it.secondaryUrl + ')'
+              'aria-label': secLabelText + ' — otwórz ' + it.secondaryUrl + ' w nowej karcie'
             });
             secBtn.innerHTML = (isGitHub ? ICONS.github : ICONS.external) + '<span>' + escapeHtml(secLabelText) + '</span>';
             actions.appendChild(secBtn);
@@ -7324,6 +8813,10 @@
         }
         var wrap = el('div', 'table-wrap');
         var table = el('table', 'm1-table');
+        var cap = document.createElement('caption');
+        cap.className = 'sr-only';
+        cap.textContent = stripRichTerms(block.heading || 'Tabela z poradnika');
+        table.appendChild(cap);
         var thead = document.createElement('thead');
         var trh = document.createElement('tr');
         for (var h = 0; h < block.headers.length; h++) {
@@ -7652,11 +9145,7 @@
 
             var card = el('div', 'prereq-card' + (checked ? ' checked' : ''), {
               role: 'listitem',
-              tabindex: '0',
-              'data-prereq-id': item.id,
-              'aria-haspopup': 'dialog',
-              'aria-controls': 'prereq-modal',
-              'aria-label': 'Pokaż szczegóły wymagania: ' + meta.title
+              'data-prereq-id': item.id
             });
             var top = el('div', 'prereq-card-top');
 
@@ -7686,7 +9175,12 @@
             setRich(nameEl, meta.title);
 
             var bottom = el('div', 'prereq-card-bottom');
-            var statusEl = el('span', 'prereq-status');
+            var statusEl = el('button', 'prereq-status', {
+              type: 'button',
+              'aria-haspopup': 'dialog',
+              'aria-expanded': 'false',
+              'aria-label': 'Sprawdź szczegóły wymagania: ' + stripRichTerms(meta.title)
+            });
             statusEl.textContent = checked ? 'OK ✓' : 'Sprawdź szczegóły';
 
             cb.addEventListener('change', function () {
@@ -7698,13 +9192,13 @@
 
             card.addEventListener('click', function (e) {
               if (e.target && e.target.closest && e.target.closest('.prereq-cb-label')) return;
+              if (e.target && e.target.closest && e.target.closest('.prereq-status')) return;
               openPrereqModal(item.id, card);
             });
-            card.addEventListener('keydown', function (e) {
-              if (e.target === card && (e.key === 'Enter' || e.key === ' ')) {
-                e.preventDefault();
-                openPrereqModal(item.id, card);
-              }
+
+            statusEl.addEventListener('click', function (e) {
+              e.stopPropagation();
+              openPrereqModal(item.id, statusEl);
             });
 
             top.appendChild(cbLabel);
@@ -7733,9 +9227,12 @@
           (function (entry) {
             if (filter !== 'all' && entry.category !== filter) return;
             shown++;
+            var chipLabel = stripRichTerms(entry.term);
+            var chipCat = GLOSSARY_CATEGORY_LABELS[entry.category] || 'Podstawy';
             var btn = el('button', 'glossary-chip-card', {
               type: 'button',
-              'aria-label': 'Otwórz wyjaśnienie pojęcia: ' + stripRichTerms(entry.term)
+              'aria-haspopup': 'dialog',
+              'aria-expanded': 'false'
             });
             var top = el('div', 'glossary-chip-top');
             var name = el('span', 'glossary-chip-name');
@@ -7746,10 +9243,13 @@
             top.appendChild(q);
 
             var cat = el('span', 'glossary-chip-cat');
-            cat.textContent = GLOSSARY_CATEGORY_LABELS[entry.category] || 'Podstawy';
+            cat.textContent = chipCat;
 
             btn.appendChild(top);
             btn.appendChild(cat);
+            var chipSr = el('span', 'sr-only');
+            chipSr.textContent = ' — otwórz wyjaśnienie pojęcia';
+            btn.appendChild(chipSr);
             btn.addEventListener('click', function () {
               openGlossaryModal(entry.id, btn);
             });
@@ -7898,7 +9398,8 @@
 
         var headBtn = el('button', 'task-card-head-btn', {
           type: 'button',
-          'aria-label': 'Otwórz szczegóły misji ' + idStr + ': ' + stripRichTerms(task.title)
+          'aria-haspopup': 'dialog',
+          'aria-expanded': 'false'
         });
 
         var numBadge = el('span', 'task-num', { 'aria-hidden': 'true' });
@@ -7933,6 +9434,9 @@
 
         headBtn.appendChild(numBadge);
         headBtn.appendChild(headMain);
+        var headSr = el('span', 'sr-only');
+        headSr.textContent = ' — otwórz szczegóły misji ' + idStr;
+        headBtn.appendChild(headSr);
         headBtn.addEventListener('click', function () {
           openTaskModal(task.id, headBtn);
         });
@@ -7944,7 +9448,7 @@
         });
         doneCb.checked = taskState.done;
         var doneLbl = el('span', 'task-done-lbl', { 'aria-hidden': 'true' });
-        doneLbl.textContent = taskState.done ? 'OK ✓' : 'Zrobione';
+        doneLbl.textContent = taskState.done ? 'OK ✓' : 'Oznacz';
         doneCb.addEventListener('change', function () {
           syncTaskDoneUI(task.id, doneCb.checked);
           persistStateNow();
@@ -7972,7 +9476,7 @@
           footerLeft.appendChild(subBadge);
         }
 
-        var tagsWrap = el('div', 'task-tags-inline', { 'aria-label': 'Tagi narzędzi w misji ' + idStr });
+        var tagsWrap = el('div', 'task-tags-inline', { role: 'group', 'aria-label': 'Tagi narzędzi w misji ' + idStr });
         var maxTags = Math.min(task.tags.length, 3);
         for (var t = 0; t < maxTags; t++) {
           (function (tagName) {
@@ -7998,11 +9502,12 @@
         var openBtn = el('button', 'task-open-btn', {
           type: 'button',
           'aria-haspopup': 'dialog',
-          'aria-expanded': 'false',
-          'aria-controls': 'task-modal',
-          'aria-label': 'Otwórz szczegóły misji ' + idStr
+          'aria-expanded': 'false'
         });
         openBtn.textContent = 'Otwórz szczegóły →';
+        var openSr = el('span', 'sr-only');
+        openSr.textContent = ' misji ' + idStr + ': ' + stripRichTerms(task.title);
+        openBtn.appendChild(openSr);
         openBtn.addEventListener('click', function () {
           openTaskModal(task.id, openBtn);
         });
@@ -8035,12 +9540,14 @@
           var inlineBody = document.getElementById('task-inline-body-' + idStr);
           if (!inlineBody) continue;
 
+          var headBtn = card.querySelector('.task-card-head-btn');
           if (allMissionsExpanded) {
             if (!inlineBody.childNodes.length) {
               inlineBody.appendChild(buildTaskBodyContent(task, 'inline-t' + idStr));
             }
             inlineBody.removeAttribute('hidden');
             card.classList.add('is-expanded');
+            if (headBtn) headBtn.setAttribute('aria-expanded', 'true');
             if (normQuery) {
               clearHighlights(inlineBody);
               highlightMatchesInNode(inlineBody, normQuery);
@@ -8048,6 +9555,7 @@
           } else {
             inlineBody.setAttribute('hidden', '');
             card.classList.remove('is-expanded');
+            if (headBtn) headBtn.setAttribute('aria-expanded', 'false');
           }
         }
 
@@ -8253,7 +9761,7 @@
             href: it.url,
             target: '_blank',
             rel: 'noopener noreferrer',
-            'aria-label': 'Otwórz ' + stripRichTerms(it.name) + ' (' + displayUrl + ')'
+            'aria-label': displayUrl + ' — otwórz ' + stripRichTerms(it.name) + ' w nowej karcie'
           });
           a.innerHTML = '<span class="curated-card-link-url">' + escapeHtml(displayUrl) + '</span>' + ICONS.external;
           foot.appendChild(a);
@@ -8332,7 +9840,7 @@
         var pct = Math.round((doneTotal / 10) * 100);
 
         document.getElementById('progress-summary').textContent = doneTotal + '/10';
-        document.getElementById('kpi-missions-sub').textContent = 'Część A: ' + doneA + '/6 podstawowych • Część B: ' + doneB + '/4 opcjonalnych';
+        document.getElementById('kpi-missions-sub').textContent = 'Ukończono ' + doneTotal + ' z 10 misji';
         document.getElementById('kpi-part-a-badge').style.display = doneA === 6 ? 'inline-flex' : 'none';
         document.getElementById('part-a-counter').textContent = doneA + ' / 6 ukończonych';
         document.getElementById('part-b-counter').textContent = doneB + ' / 4 ukończonych';
@@ -8709,6 +10217,7 @@
         btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
         icon.innerHTML = isDark ? ICONS.sun : ICONS.moon;
         label.textContent = isDark ? 'Motyw jasny' : 'Motyw ciemny';
+        btn.setAttribute('aria-label', label.textContent + ' — przełącz motyw ciemny i jasny');
         var metaTheme = document.querySelector('meta[name="theme-color"]');
         if (metaTheme) metaTheme.setAttribute('content', isDark ? '#0a0f1a' : '#f1f5f9');
       }
@@ -8739,6 +10248,42 @@
         for (var k = 0; k < targets.length; k++) {
           var node = document.getElementById(targets[k]);
           if (node) observer.observe(node);
+        }
+      }
+
+      /* Przenoszenie fokusu na cel kotwicy (skip link + nawigacja sekcji).
+         Bez tego anchor zmienia tylko URL, a czytnik ekranu dalej czyta to samo. */
+      function focusAnchorTarget(hash) {
+        var id = String(hash || '').replace(/^#/, '');
+        if (!id) return;
+        var node = document.getElementById(id);
+        if (!node) return;
+        if (!node.hasAttribute('tabindex')) node.setAttribute('tabindex', '-1');
+        try { node.focus({ preventScroll: true }); } catch (e) { node.focus(); }
+      }
+
+      function initAnchorFocus() {
+        var sel = '.skip-link, .anchor-link, .mobile-bottom-link, .btn-hero-start, .btn-hero-secondary, .kpi-card-link';
+        var links = document.querySelectorAll(sel);
+        for (var i = 0; i < links.length; i++) {
+          links[i].addEventListener('click', function (e) {
+            var href = this.getAttribute('href') || '';
+            if (href.charAt(0) !== '#') return;
+            var target = document.getElementById(href.slice(1));
+            if (!target) return;
+            e.preventDefault();
+            var sec = this.getAttribute('data-section');
+            if (sec) {
+              var allAnchorLinks = document.querySelectorAll('.anchor-link');
+              for (var j = 0; j < allAnchorLinks.length; j++) {
+                allAnchorLinks[j].classList.toggle('active', allAnchorLinks[j].getAttribute('data-section') === sec);
+              }
+            }
+            var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            target.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+            focusAnchorTarget(href);
+            if (history.replaceState) history.replaceState(null, '', href);
+          });
         }
       }
 
@@ -8837,6 +10382,14 @@
           });
         }
 
+        /* Otwieranie modalu "Czego się nauczysz" z boxa 2 hero */
+        var openLearnBtn = document.getElementById('btn-open-learn');
+        if (openLearnBtn) {
+          openLearnBtn.addEventListener('click', function () {
+            openLearnModal(openLearnBtn);
+          });
+        }
+
         /* Otwieranie modalu formularza kontaktowego z karty hero oraz ze stopki */
         var openContactBtn = document.getElementById('btn-open-contact');
         if (openContactBtn) {
@@ -8914,6 +10467,11 @@
               closeContactModal();
               return;
             }
+            if (isLearnModalOpen()) {
+              e.preventDefault();
+              closeLearnModal();
+              return;
+            }
             if (isPrereqModalOpen()) {
               e.preventDefault();
               closePrereqModal();
@@ -8985,6 +10543,7 @@
 
           if (isModalOpen()) closeGlossaryModal();
           if (isContactModalOpen()) closeContactModal();
+          if (isLearnModalOpen()) closeLearnModal();
           if (isPrereqModalOpen()) closePrereqModal();
           if (isTaskModalOpen()) closeTaskModal();
           if (isCompendiumModalOpen()) closeCompendiumModal();
@@ -9012,7 +10571,67 @@
         });
       }
 
+      /* ===== LICZNIK ODWIEDZIN ===== */
+      function formatVisitCount(value) {
+        try {
+          return new Intl.NumberFormat('pl-PL').format(value);
+        } catch (e) {
+          return String(value);
+        }
+      }
+
+      function setVisitCounter(value) {
+        var valueEl = document.getElementById('visit-counter-value');
+        if (!valueEl || typeof value !== 'number') return;
+        valueEl.textContent = formatVisitCount(value);
+      }
+
+      function isMainPage() {
+        var path = window.location.pathname || '/';
+        var subpages = ['slowownik', 'kompendium', 'providerzy', 'linki', 'dokumentacja'];
+        for (var i = 0; i < subpages.length; i++) {
+          if (path.indexOf('/' + subpages[i]) !== -1) return false;
+        }
+        return true;
+      }
+
+      function initVisitCounter() {
+        if (!document.getElementById('visit-counter') || !window.fetch) return;
+        // Licznik tylko na stronie głównej — podstrony mają własne widoki.
+        if (!isMainPage()) return;
+
+        var wasCountedInSession = false;
+        try {
+          wasCountedInSession = window.sessionStorage.getItem('m1_visit_counted') === '1';
+        } catch (e) {
+          wasCountedInSession = false;
+        }
+
+        window.fetch('/api/visits', {
+          method: wasCountedInSession ? 'GET' : 'POST',
+          headers: { Accept: 'application/json' },
+          cache: 'no-store'
+        }).then(function (response) {
+          if (!response.ok) throw new Error('Visit counter HTTP ' + response.status);
+          return response.json();
+        }).then(function (data) {
+          var count = data && data.count;
+          if (typeof count !== 'number') return;
+          setVisitCounter(count);
+          if (!wasCountedInSession) {
+            try {
+              window.sessionStorage.setItem('m1_visit_counted', '1');
+            } catch (e) {
+              // Brak sessionStorage nie powinien psuć wyświetlania licznika.
+            }
+          }
+        }).catch(function () {
+          // Licznik pozostaje jako „—”, gdy API jest niedostępne.
+        });
+      }
+
       /* ===== INICJALIZACJA ===== */
+      initVisitCounter();
       updateThemeButton();
       renderSection0();
       renderGlossarySection();
@@ -9027,7 +10646,8 @@
       applyFilters();
       bindEvents();
       initScrollSpy();
-    })();
+      initAnchorFocus();
+      })();
   </script>
 </body>
 </html>
