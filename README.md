@@ -40,8 +40,6 @@ Ten sam plik `index.html` jest serwowany pod pięcioma widokami, które klient p
 | `/linki` | przydatne linki |
 | `/dokumentacja` | poradnik czytania dokumentacji |
 
-Serwer obsługuje też prefiksy `/zadanie-domowe-AI-1/<podstrona>` oraz `/AI-dla-poczatkujacych/pierwsza-misja-PC/<podstrona>`.
-
 ## Licznik odwiedzin
 
 Odwiedziny zlicza serwer Node (`server.mjs`), a nie przeglądarka, więc liczba przeżywa restart i jest wspólna dla wszystkich odwiedzających.

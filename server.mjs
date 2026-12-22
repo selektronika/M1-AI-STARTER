@@ -199,25 +199,15 @@ const SUBPAGE_NAMES = ['slowownik', 'kompendium', 'providerzy', 'linki', 'dokume
 const HTML_ROUTES = new Set([
   '/',
   '/index.html',
-  '/AI-dla-poczatkujacych/pierwsza-misja-PC',
-  '/AI-dla-poczatkujacych/pierwsza-misja-PC/',
-  '/AI-dla-poczatkujacych/pierwsza-misja-PC/index.html',
-  // Krótszy, alternatywny adres tej samej strony (pierwsze zadanie domowe AI).
-  '/zadanie-domowe-AI-1',
-  '/zadanie-domowe-AI-1/',
-  '/zadanie-domowe-AI-1/index.html',
 ]);
 
 // Podstrony (all-in-one nie działa — user chce osobne widoki).
 // Serwujemy TEN SAM index.html; router po location.pathname jest po stronie
-// klienta. Pokrywamy obie formy: gołe (subdomena) i prefiksowane (m1...).
+// klienta. Stare prefiksy (/zadanie-domowe-AI-1, /AI-dla-poczatkujacych/...)
+// zostały usunięte — obowiązują tylko gołe ścieżki.
 for (const sub of SUBPAGE_NAMES) {
   HTML_ROUTES.add(`/${sub}`);
   HTML_ROUTES.add(`/${sub}/`);
-  HTML_ROUTES.add(`/zadanie-domowe-AI-1/${sub}`);
-  HTML_ROUTES.add(`/zadanie-domowe-AI-1/${sub}/`);
-  HTML_ROUTES.add(`/AI-dla-poczatkujacych/pierwsza-misja-PC/${sub}`);
-  HTML_ROUTES.add(`/AI-dla-poczatkujacych/pierwsza-misja-PC/${sub}/`);
 }
 
 const CSP_HEADER = [

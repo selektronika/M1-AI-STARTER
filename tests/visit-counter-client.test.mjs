@@ -139,13 +139,10 @@ test('licznik działa tylko na stronie głównej — podstrony go nie odpytują'
   }
 });
 
-test('strona główna i jej warianty są traktowane jako strona główna', () => {
+test('strona główna i /index.html są traktowane jako strona główna', () => {
   const mainPages = [
     '/',
     '/index.html',
-    '/AI-dla-poczatkujacych/pierwsza-misja-PC',
-    '/AI-dla-poczatkujacych/pierwsza-misja-PC/',
-    '/zadanie-domowe-AI-1',
   ];
 
   for (const pathname of mainPages) {
